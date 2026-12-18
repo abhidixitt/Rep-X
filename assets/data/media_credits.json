@@ -1,0 +1,819 @@
+{
+  "exercise_illustrations": {
+    "source": "https://github.com/MarvinNazari/exercise-images",
+    "licence": "CC0 1.0 Universal",
+    "notes": "Illustrations are AI-generated; the source states they were checked by eye but not reviewed by a qualified coach or medical professional.",
+    "exercises": [
+      {
+        "exercise_id": "chest_01",
+        "exercise": "Flat Barbell Bench Press",
+        "matched_illustration": "Barbell Bench Press",
+        "source_id": "bench-press",
+        "start": "assets/exercises/illustrations/chest_01_start.webp",
+        "end": "assets/exercises/illustrations/chest_01_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "chest_02",
+        "exercise": "Incline Barbell Bench Press",
+        "matched_illustration": "Incline Bench Press",
+        "source_id": "incline-bench-press",
+        "start": "assets/exercises/illustrations/chest_02_start.webp",
+        "end": "assets/exercises/illustrations/chest_02_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "chest_03",
+        "exercise": "Decline Barbell Bench Press",
+        "matched_illustration": "Decline Bench Press",
+        "source_id": "decline-bench-press",
+        "start": "assets/exercises/illustrations/chest_03_start.webp",
+        "end": "assets/exercises/illustrations/chest_03_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "chest_04",
+        "exercise": "Flat Dumbbell Press",
+        "matched_illustration": "Dumbbell Chest Press",
+        "source_id": "dumbbell-chest-press",
+        "start": "assets/exercises/illustrations/chest_04_start.webp",
+        "end": "assets/exercises/illustrations/chest_04_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "chest_05",
+        "exercise": "Incline Dumbbell Press",
+        "matched_illustration": "Incline Dumbbell Press",
+        "source_id": "incline-dumbbell-press",
+        "start": "assets/exercises/illustrations/chest_05_start.webp",
+        "end": "assets/exercises/illustrations/chest_05_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "chest_06",
+        "exercise": "Dumbbell Fly",
+        "matched_illustration": "Dumbbell Fly",
+        "source_id": "dumbbell-fly",
+        "start": "assets/exercises/illustrations/chest_06_start.webp",
+        "end": "assets/exercises/illustrations/chest_06_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "chest_07",
+        "exercise": "Cable Crossover",
+        "matched_illustration": "Cable Fly High To Low",
+        "source_id": "cable-fly-high-to-low",
+        "start": "assets/exercises/illustrations/chest_07_start.webp",
+        "end": "assets/exercises/illustrations/chest_07_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "chest_08",
+        "exercise": "Pec Deck Fly",
+        "matched_illustration": "Pec Deck",
+        "source_id": "pec-deck",
+        "start": "assets/exercises/illustrations/chest_08_start.webp",
+        "end": "assets/exercises/illustrations/chest_08_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "chest_09",
+        "exercise": "Machine Chest Press",
+        "matched_illustration": "Machine Chest Press",
+        "source_id": "chest-press-machine",
+        "start": "assets/exercises/illustrations/chest_09_start.webp",
+        "end": "assets/exercises/illustrations/chest_09_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "chest_10",
+        "exercise": "Push-Ups",
+        "matched_illustration": "Push-Up",
+        "source_id": "push-up",
+        "start": "assets/exercises/illustrations/chest_10_start.webp",
+        "end": "assets/exercises/illustrations/chest_10_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "back_01",
+        "exercise": "Wide-Grip Lat Pulldown",
+        "matched_illustration": "Lat Pulldown",
+        "source_id": "lat-pulldown",
+        "start": "assets/exercises/illustrations/back_01_start.webp",
+        "end": "assets/exercises/illustrations/back_01_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "back_02",
+        "exercise": "Close-Grip Lat Pulldown",
+        "matched_illustration": "Close-Grip Lat Pulldown",
+        "source_id": "close-grip-lat-pulldown",
+        "start": "assets/exercises/illustrations/back_02_start.webp",
+        "end": "assets/exercises/illustrations/back_02_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "back_03",
+        "exercise": "Seated Cable Row",
+        "matched_illustration": "Seated Cable Row",
+        "source_id": "seated-cable-row",
+        "start": "assets/exercises/illustrations/back_03_start.webp",
+        "end": "assets/exercises/illustrations/back_03_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "back_04",
+        "exercise": "Bent-Over Barbell Row",
+        "matched_illustration": "Bent-Over Row",
+        "source_id": "bent-over-row",
+        "start": "assets/exercises/illustrations/back_04_start.webp",
+        "end": "assets/exercises/illustrations/back_04_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "back_05",
+        "exercise": "Single-Arm Dumbbell Row",
+        "matched_illustration": "Dumbbell Row",
+        "source_id": "dumbbell-row",
+        "start": "assets/exercises/illustrations/back_05_start.webp",
+        "end": "assets/exercises/illustrations/back_05_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "back_06",
+        "exercise": "T-Bar Row",
+        "matched_illustration": "T-Bar Row",
+        "source_id": "t-bar-row",
+        "start": "assets/exercises/illustrations/back_06_start.webp",
+        "end": "assets/exercises/illustrations/back_06_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "back_07",
+        "exercise": "Pull-Ups",
+        "matched_illustration": "Pull-Up",
+        "source_id": "pull-up",
+        "start": "assets/exercises/illustrations/back_07_start.webp",
+        "end": "assets/exercises/illustrations/back_07_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "back_08",
+        "exercise": "Assisted Pull-Ups",
+        "matched_illustration": "Assisted Pull-Up",
+        "source_id": "assisted-pull-up",
+        "start": "assets/exercises/illustrations/back_08_start.webp",
+        "end": "assets/exercises/illustrations/back_08_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "back_09",
+        "exercise": "Straight-Arm Pulldown",
+        "matched_illustration": "Straight-Arm Pulldown",
+        "source_id": "straight-arm-pulldown",
+        "start": "assets/exercises/illustrations/back_09_start.webp",
+        "end": "assets/exercises/illustrations/back_09_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "back_10",
+        "exercise": "Chest-Supported Row",
+        "matched_illustration": "Chest-Supported Dumbbell Row",
+        "source_id": "chest-supported-dumbbell-row",
+        "start": "assets/exercises/illustrations/back_10_start.webp",
+        "end": "assets/exercises/illustrations/back_10_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "back_11",
+        "exercise": "Machine High Row",
+        "matched_illustration": "Machine High Row",
+        "source_id": "machine-high-row",
+        "start": "assets/exercises/illustrations/back_11_start.webp",
+        "end": "assets/exercises/illustrations/back_11_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "back_12",
+        "exercise": "Back Extension",
+        "matched_illustration": "Back Extension",
+        "source_id": "back-extensions",
+        "start": "assets/exercises/illustrations/back_12_start.webp",
+        "end": "assets/exercises/illustrations/back_12_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "biceps_01",
+        "exercise": "Standing Barbell Curl",
+        "matched_illustration": "Barbell Curl",
+        "source_id": "barbell-curl",
+        "start": "assets/exercises/illustrations/biceps_01_start.webp",
+        "end": "assets/exercises/illustrations/biceps_01_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "biceps_02",
+        "exercise": "EZ-Bar Curl",
+        "matched_illustration": "EZ-Bar Curl",
+        "source_id": "ez-bar-curl",
+        "start": "assets/exercises/illustrations/biceps_02_start.webp",
+        "end": "assets/exercises/illustrations/biceps_02_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "biceps_03",
+        "exercise": "Alternating Dumbbell Curl",
+        "matched_illustration": "Alternating Dumbbell Curl",
+        "source_id": "alternating-dumbbell-curl",
+        "start": "assets/exercises/illustrations/biceps_03_start.webp",
+        "end": "assets/exercises/illustrations/biceps_03_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "biceps_04",
+        "exercise": "Hammer Curl",
+        "matched_illustration": "Hammer Curl",
+        "source_id": "hammer-curls",
+        "start": "assets/exercises/illustrations/biceps_04_start.webp",
+        "end": "assets/exercises/illustrations/biceps_04_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "biceps_05",
+        "exercise": "Preacher Curl",
+        "matched_illustration": "Preacher Curl",
+        "source_id": "preacher-curl",
+        "start": "assets/exercises/illustrations/biceps_05_start.webp",
+        "end": "assets/exercises/illustrations/biceps_05_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "biceps_06",
+        "exercise": "Concentration Curl",
+        "matched_illustration": "Concentration Curl",
+        "source_id": "concentration-curl",
+        "start": "assets/exercises/illustrations/biceps_06_start.webp",
+        "end": "assets/exercises/illustrations/biceps_06_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "biceps_07",
+        "exercise": "Cable Curl",
+        "matched_illustration": "Cable Curl",
+        "source_id": "cable-curl",
+        "start": "assets/exercises/illustrations/biceps_07_start.webp",
+        "end": "assets/exercises/illustrations/biceps_07_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "biceps_08",
+        "exercise": "Incline Dumbbell Curl",
+        "matched_illustration": "Incline Dumbbell Curl",
+        "source_id": "incline-dumbbell-curl",
+        "start": "assets/exercises/illustrations/biceps_08_start.webp",
+        "end": "assets/exercises/illustrations/biceps_08_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "biceps_09",
+        "exercise": "Reverse Curl",
+        "matched_illustration": "Reverse Curl",
+        "source_id": "reverse-curl",
+        "start": "assets/exercises/illustrations/biceps_09_start.webp",
+        "end": "assets/exercises/illustrations/biceps_09_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "biceps_10",
+        "exercise": "Spider Curl",
+        "matched_illustration": "Spider Curl",
+        "source_id": "spider-curl",
+        "start": "assets/exercises/illustrations/biceps_10_start.webp",
+        "end": "assets/exercises/illustrations/biceps_10_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "triceps_01",
+        "exercise": "Rope Pushdown",
+        "matched_illustration": "Tricep Pushdown",
+        "source_id": "tricep-pushdowns",
+        "start": "assets/exercises/illustrations/triceps_01_start.webp",
+        "end": "assets/exercises/illustrations/triceps_01_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "triceps_02",
+        "exercise": "Straight-Bar Pushdown",
+        "matched_illustration": "Tricep Pushdown",
+        "source_id": "tricep-pushdowns",
+        "start": "assets/exercises/illustrations/triceps_02_start.webp",
+        "end": "assets/exercises/illustrations/triceps_02_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "triceps_03",
+        "exercise": "V-Bar Pushdown",
+        "matched_illustration": "Tricep Pushdown",
+        "source_id": "tricep-pushdowns",
+        "start": "assets/exercises/illustrations/triceps_03_start.webp",
+        "end": "assets/exercises/illustrations/triceps_03_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "triceps_04",
+        "exercise": "Overhead Dumbbell Extension",
+        "matched_illustration": "Overhead Triceps Extension",
+        "source_id": "overhead-triceps-extension",
+        "start": "assets/exercises/illustrations/triceps_04_start.webp",
+        "end": "assets/exercises/illustrations/triceps_04_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "triceps_05",
+        "exercise": "Overhead Cable Extension",
+        "matched_illustration": "Cable Overhead Triceps Extension",
+        "source_id": "cable-overhead-triceps-extension",
+        "start": "assets/exercises/illustrations/triceps_05_start.webp",
+        "end": "assets/exercises/illustrations/triceps_05_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "triceps_06",
+        "exercise": "EZ-Bar Skull Crusher",
+        "matched_illustration": "Skull Crusher",
+        "source_id": "skull-crushers",
+        "start": "assets/exercises/illustrations/triceps_06_start.webp",
+        "end": "assets/exercises/illustrations/triceps_06_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "triceps_07",
+        "exercise": "Close-Grip Bench Press",
+        "matched_illustration": "Close-Grip Bench Press",
+        "source_id": "close-grip-bench-press",
+        "start": "assets/exercises/illustrations/triceps_07_start.webp",
+        "end": "assets/exercises/illustrations/triceps_07_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "triceps_08",
+        "exercise": "Parallel-Bar Triceps Dips",
+        "matched_illustration": "Dips",
+        "source_id": "dips",
+        "start": "assets/exercises/illustrations/triceps_08_start.webp",
+        "end": "assets/exercises/illustrations/triceps_08_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "triceps_09",
+        "exercise": "Dumbbell Kickback",
+        "matched_illustration": "Triceps Kickback",
+        "source_id": "dumbbell-kickback",
+        "start": "assets/exercises/illustrations/triceps_09_start.webp",
+        "end": "assets/exercises/illustrations/triceps_09_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "triceps_10",
+        "exercise": "Single-Arm Cable Pushdown",
+        "matched_illustration": "Tricep Pushdown",
+        "source_id": "tricep-pushdowns",
+        "start": "assets/exercises/illustrations/triceps_10_start.webp",
+        "end": "assets/exercises/illustrations/triceps_10_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "shoulders_01",
+        "exercise": "Seated Dumbbell Shoulder Press",
+        "matched_illustration": "Dumbbell Shoulder Press",
+        "source_id": "dumbbell-shoulder-press",
+        "start": "assets/exercises/illustrations/shoulders_01_start.webp",
+        "end": "assets/exercises/illustrations/shoulders_01_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "shoulders_02",
+        "exercise": "Barbell Overhead Press",
+        "matched_illustration": "Overhead Press",
+        "source_id": "overhead-press",
+        "start": "assets/exercises/illustrations/shoulders_02_start.webp",
+        "end": "assets/exercises/illustrations/shoulders_02_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "shoulders_03",
+        "exercise": "Machine Shoulder Press",
+        "matched_illustration": "Machine Shoulder Press",
+        "source_id": "shoulder-press-machine",
+        "start": "assets/exercises/illustrations/shoulders_03_start.webp",
+        "end": "assets/exercises/illustrations/shoulders_03_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "shoulders_04",
+        "exercise": "Dumbbell Lateral Raise",
+        "matched_illustration": "Lateral Raise",
+        "source_id": "lateral-raises",
+        "start": "assets/exercises/illustrations/shoulders_04_start.webp",
+        "end": "assets/exercises/illustrations/shoulders_04_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "shoulders_05",
+        "exercise": "Cable Lateral Raise",
+        "matched_illustration": "Cable Lateral Raise",
+        "source_id": "cable-lateral-raise",
+        "start": "assets/exercises/illustrations/shoulders_05_start.webp",
+        "end": "assets/exercises/illustrations/shoulders_05_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "shoulders_06",
+        "exercise": "Dumbbell Front Raise",
+        "matched_illustration": "Front Raise",
+        "source_id": "front-raises",
+        "start": "assets/exercises/illustrations/shoulders_06_start.webp",
+        "end": "assets/exercises/illustrations/shoulders_06_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "shoulders_07",
+        "exercise": "Arnold Press",
+        "matched_illustration": "Arnold Press",
+        "source_id": "arnold-press",
+        "start": "assets/exercises/illustrations/shoulders_07_start.webp",
+        "end": "assets/exercises/illustrations/shoulders_07_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "shoulders_08",
+        "exercise": "Reverse Pec Deck Fly",
+        "matched_illustration": "Reverse Pec Deck",
+        "source_id": "reverse-pec-deck",
+        "start": "assets/exercises/illustrations/shoulders_08_start.webp",
+        "end": "assets/exercises/illustrations/shoulders_08_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "shoulders_09",
+        "exercise": "Rope Face Pull",
+        "matched_illustration": "Face Pull",
+        "source_id": "face-pulls",
+        "start": "assets/exercises/illustrations/shoulders_09_start.webp",
+        "end": "assets/exercises/illustrations/shoulders_09_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "shoulders_10",
+        "exercise": "Bent-Over Rear Delt Fly",
+        "matched_illustration": "Rear Delt Fly",
+        "source_id": "rear-delt-fly",
+        "start": "assets/exercises/illustrations/shoulders_10_start.webp",
+        "end": "assets/exercises/illustrations/shoulders_10_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "legs_01",
+        "exercise": "Barbell Squat",
+        "matched_illustration": "Barbell Back Squat",
+        "source_id": "squat",
+        "start": "assets/exercises/illustrations/legs_01_start.webp",
+        "end": "assets/exercises/illustrations/legs_01_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "legs_02",
+        "exercise": "Leg Press",
+        "matched_illustration": "Leg Press",
+        "source_id": "leg-press",
+        "start": "assets/exercises/illustrations/legs_02_start.webp",
+        "end": "assets/exercises/illustrations/legs_02_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "legs_03",
+        "exercise": "Leg Extension",
+        "matched_illustration": "Leg Extension",
+        "source_id": "leg-extension",
+        "start": "assets/exercises/illustrations/legs_03_start.webp",
+        "end": "assets/exercises/illustrations/legs_03_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "legs_04",
+        "exercise": "Seated Leg Curl",
+        "matched_illustration": "Seated Leg Curl",
+        "source_id": "seated-leg-curl",
+        "start": "assets/exercises/illustrations/legs_04_start.webp",
+        "end": "assets/exercises/illustrations/legs_04_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "legs_05",
+        "exercise": "Lying Leg Curl",
+        "matched_illustration": "Leg Curl",
+        "source_id": "leg-curl",
+        "start": "assets/exercises/illustrations/legs_05_start.webp",
+        "end": "assets/exercises/illustrations/legs_05_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "legs_06",
+        "exercise": "Romanian Deadlift",
+        "matched_illustration": "Romanian Deadlift",
+        "source_id": "romanian-deadlift",
+        "start": "assets/exercises/illustrations/legs_06_start.webp",
+        "end": "assets/exercises/illustrations/legs_06_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "legs_07",
+        "exercise": "Walking Lunges",
+        "matched_illustration": "Dumbbell Lunge",
+        "source_id": "dumbbell-lunge",
+        "start": "assets/exercises/illustrations/legs_07_start.webp",
+        "end": "assets/exercises/illustrations/legs_07_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "legs_08",
+        "exercise": "Bulgarian Split Squat",
+        "matched_illustration": "Bulgarian Split Squat",
+        "source_id": "bulgarian-split-squat",
+        "start": "assets/exercises/illustrations/legs_08_start.webp",
+        "end": "assets/exercises/illustrations/legs_08_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "legs_09",
+        "exercise": "Standing Calf Raise",
+        "matched_illustration": "Calf Raises",
+        "source_id": "calf-raises",
+        "start": "assets/exercises/illustrations/legs_09_start.webp",
+        "end": "assets/exercises/illustrations/legs_09_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "legs_10",
+        "exercise": "Seated Calf Raise",
+        "matched_illustration": "Seated Calf Raise",
+        "source_id": "seated-calf-raise",
+        "start": "assets/exercises/illustrations/legs_10_start.webp",
+        "end": "assets/exercises/illustrations/legs_10_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "abs_01",
+        "exercise": "Crunches",
+        "matched_illustration": "Crunch",
+        "source_id": "crunches",
+        "start": "assets/exercises/illustrations/abs_01_start.webp",
+        "end": "assets/exercises/illustrations/abs_01_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "abs_02",
+        "exercise": "Reverse Crunches",
+        "matched_illustration": "Reverse Crunch",
+        "source_id": "reverse-crunch",
+        "start": "assets/exercises/illustrations/abs_02_start.webp",
+        "end": "assets/exercises/illustrations/abs_02_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "abs_03",
+        "exercise": "Lying Leg Raises",
+        "matched_illustration": "Leg Raise",
+        "source_id": "leg-raises",
+        "start": "assets/exercises/illustrations/abs_03_start.webp",
+        "end": "assets/exercises/illustrations/abs_03_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "abs_04",
+        "exercise": "Hanging Knee Raises",
+        "matched_illustration": "Hanging Knee Raise",
+        "source_id": "hanging-knee-raise",
+        "start": "assets/exercises/illustrations/abs_04_start.webp",
+        "end": "assets/exercises/illustrations/abs_04_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "abs_05",
+        "exercise": "Cable Crunches",
+        "matched_illustration": "Cable Crunch",
+        "source_id": "cable-crunch",
+        "start": "assets/exercises/illustrations/abs_05_start.webp",
+        "end": "assets/exercises/illustrations/abs_05_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "abs_06",
+        "exercise": "Russian Twists",
+        "matched_illustration": "Russian Twist",
+        "source_id": "russian-twists",
+        "start": "assets/exercises/illustrations/abs_06_start.webp",
+        "end": "assets/exercises/illustrations/abs_06_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "abs_07",
+        "exercise": "Forearm Plank",
+        "matched_illustration": "Plank",
+        "source_id": "plank",
+        "start": "assets/exercises/illustrations/abs_07_start.webp",
+        "end": "assets/exercises/illustrations/abs_07_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "abs_08",
+        "exercise": "Bicycle Crunches",
+        "matched_illustration": "Bicycle Crunch",
+        "source_id": "bicycle-crunch",
+        "start": "assets/exercises/illustrations/abs_08_start.webp",
+        "end": "assets/exercises/illustrations/abs_08_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      },
+      {
+        "exercise_id": "dead_hang_01",
+        "exercise": "Dead Hang",
+        "matched_illustration": "Dead Hang",
+        "source_id": "dead-hang",
+        "start": "assets/exercises/illustrations/dead_hang_01_start.webp",
+        "end": "assets/exercises/illustrations/dead_hang_01_end.webp",
+        "source": "https://github.com/MarvinNazari/exercise-images",
+        "licence": "CC0 1.0 Universal"
+      }
+    ]
+  },
+  "muscle_maps": {
+    "source": "https://github.com/NextSolutionsStudio/anatome",
+    "generator": "https://api.anatome.dev/generateImage",
+    "licence": "Anatome Apache-2.0; anatomy paths by Hicham El Boussarghini, MIT",
+    "primary_colour": "#DC2626",
+    "secondary_colour": "#F59E0B",
+    "map_count": 37,
+    "paths": [
+      "assets/anatomy/muscle_maps/abs.svg",
+      "assets/anatomy/muscle_maps/abs__obliques__plus__deltoids__gluteal.svg",
+      "assets/anatomy/muscle_maps/abs__plus__obliques.svg",
+      "assets/anatomy/muscle_maps/biceps.svg",
+      "assets/anatomy/muscle_maps/biceps__forearm.svg",
+      "assets/anatomy/muscle_maps/calves.svg",
+      "assets/anatomy/muscle_maps/chest.svg",
+      "assets/anatomy/muscle_maps/chest__plus__abs__deltoids__triceps.svg",
+      "assets/anatomy/muscle_maps/chest__plus__deltoids.svg",
+      "assets/anatomy/muscle_maps/chest__plus__deltoids__triceps.svg",
+      "assets/anatomy/muscle_maps/chest__triceps.svg",
+      "assets/anatomy/muscle_maps/deltoids.svg",
+      "assets/anatomy/muscle_maps/deltoids__plus__trapezius.svg",
+      "assets/anatomy/muscle_maps/deltoids__plus__trapezius__triceps.svg",
+      "assets/anatomy/muscle_maps/deltoids__plus__trapezius__upper-back.svg",
+      "assets/anatomy/muscle_maps/deltoids__plus__triceps.svg",
+      "assets/anatomy/muscle_maps/deltoids__trapezius__plus__biceps__upper-back.svg",
+      "assets/anatomy/muscle_maps/forearm__plus__deltoids__upper-back.svg",
+      "assets/anatomy/muscle_maps/gluteal__hamstring__plus__lower-back.svg",
+      "assets/anatomy/muscle_maps/gluteal__quadriceps__plus__abs__calves__hamstring.svg",
+      "assets/anatomy/muscle_maps/gluteal__quadriceps__plus__hamstring.svg",
+      "assets/anatomy/muscle_maps/hamstring.svg",
+      "assets/anatomy/muscle_maps/lower-back__plus__gluteal__hamstring.svg",
+      "assets/anatomy/muscle_maps/obliques__plus__abs.svg",
+      "assets/anatomy/muscle_maps/quadriceps.svg",
+      "assets/anatomy/muscle_maps/quadriceps__plus__gluteal.svg",
+      "assets/anatomy/muscle_maps/quadriceps__plus__gluteal__hamstring.svg",
+      "assets/anatomy/muscle_maps/trapezius__upper-back__plus__abs__biceps__deltoids.svg",
+      "assets/anatomy/muscle_maps/triceps.svg",
+      "assets/anatomy/muscle_maps/triceps__plus__abs.svg",
+      "assets/anatomy/muscle_maps/triceps__plus__chest__deltoids.svg",
+      "assets/anatomy/muscle_maps/triceps__plus__deltoids.svg",
+      "assets/anatomy/muscle_maps/upper-back.svg",
+      "assets/anatomy/muscle_maps/upper-back__plus__biceps.svg",
+      "assets/anatomy/muscle_maps/upper-back__plus__biceps__deltoids__trapezius.svg",
+      "assets/anatomy/muscle_maps/upper-back__plus__biceps__lower-back__trapezius.svg",
+      "assets/anatomy/muscle_maps/upper-back__plus__biceps__trapezius.svg"
+    ]
+  },
+  "skill_academy_maps": {
+    "licence": "Anatome Apache-2.0; anatomy paths by Hicham El Boussarghini, MIT",
+    "source": "https://github.com/NextSolutionsStudio/anatome",
+    "notes": "Maps highlight muscle regions only. They are not movement demonstrations or medical advice.",
+    "skills": [
+      {
+        "skill_id": "pull_up",
+        "maps": [
+          "assets/anatomy/muscle_maps/upper-back__plus__biceps__trapezius.svg"
+        ]
+      },
+      {
+        "skill_id": "planche",
+        "maps": [
+          "assets/anatomy/muscle_maps/chest__plus__deltoids__triceps.svg"
+        ]
+      },
+      {
+        "skill_id": "muscle_up",
+        "maps": [
+          "assets/anatomy/muscle_maps/trapezius__upper-back__plus__abs__biceps__deltoids.svg",
+          "assets/anatomy/muscle_maps/triceps__plus__chest__deltoids.svg"
+        ]
+      },
+      {
+        "skill_id": "elbow_lever",
+        "maps": [
+          "assets/anatomy/muscle_maps/chest__plus__abs__deltoids__triceps.svg"
+        ]
+      },
+      {
+        "skill_id": "handstand",
+        "maps": [
+          "assets/anatomy/muscle_maps/deltoids__plus__trapezius__triceps.svg"
+        ]
+      },
+      {
+        "skill_id": "one_arm_handstand",
+        "maps": [
+          "assets/anatomy/muscle_maps/deltoids__plus__trapezius__triceps.svg",
+          "assets/anatomy/muscle_maps/abs__plus__obliques.svg"
+        ]
+      }
+    ]
+  },
+  "skill_motion_models": {
+    "source": "https://github.com/blwsk/exercise-animations/blob/be16cb22c4ceb4ad134894250062fd0782410233/THIRD_PARTY_ASSETS.md",
+    "model": "Form v2.1 human mesh, derived from MakeHuman graphical assets",
+    "model_license": "CC0-1.0",
+    "additional_credits": "MakeHuman Community, Data Collection AB, Joel Palmius and Jonas Hauquier",
+    "assets": "assets/academy_demos/*.gif",
+    "notes": "REP X authored the 3D motion, equipment, camera, and illustrative muscle coloring used to render the offline GIFs. Muscle coloring indicates regions. The animations have not been reviewed by a coach."
+  }
+}

@@ -1,0 +1,428 @@
+[
+  {
+    "id": "chest_01",
+    "exercise": "Flat Barbell Bench Press",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "chest_02",
+    "exercise": "Incline Barbell Bench Press",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "chest_03",
+    "exercise": "Decline Barbell Bench Press",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "chest_04",
+    "exercise": "Flat Dumbbell Press",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "chest_05",
+    "exercise": "Incline Dumbbell Press",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "chest_06",
+    "exercise": "Dumbbell Fly",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "chest_07",
+    "exercise": "Cable Crossover",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "chest_08",
+    "exercise": "Pec Deck Fly",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "chest_09",
+    "exercise": "Machine Chest Press",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "chest_10",
+    "exercise": "Push-Ups",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "back_01",
+    "exercise": "Wide-Grip Lat Pulldown",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "back_02",
+    "exercise": "Close-Grip Lat Pulldown",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "back_03",
+    "exercise": "Seated Cable Row",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "back_04",
+    "exercise": "Bent-Over Barbell Row",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "back_05",
+    "exercise": "Single-Arm Dumbbell Row",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "back_06",
+    "exercise": "T-Bar Row",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "back_07",
+    "exercise": "Pull-Ups",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "back_08",
+    "exercise": "Assisted Pull-Ups",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "back_09",
+    "exercise": "Straight-Arm Pulldown",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "back_10",
+    "exercise": "Chest-Supported Row",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "back_11",
+    "exercise": "Machine High Row",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "back_12",
+    "exercise": "Back Extension",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "biceps_01",
+    "exercise": "Standing Barbell Curl",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "biceps_02",
+    "exercise": "EZ-Bar Curl",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "biceps_03",
+    "exercise": "Alternating Dumbbell Curl",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "biceps_04",
+    "exercise": "Hammer Curl",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "biceps_05",
+    "exercise": "Preacher Curl",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "biceps_06",
+    "exercise": "Concentration Curl",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "biceps_07",
+    "exercise": "Cable Curl",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "biceps_08",
+    "exercise": "Incline Dumbbell Curl",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "biceps_09",
+    "exercise": "Reverse Curl",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "biceps_10",
+    "exercise": "Spider Curl",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "triceps_01",
+    "exercise": "Rope Pushdown",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "triceps_02",
+    "exercise": "Straight-Bar Pushdown",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "triceps_03",
+    "exercise": "V-Bar Pushdown",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "triceps_04",
+    "exercise": "Overhead Dumbbell Extension",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "triceps_05",
+    "exercise": "Overhead Cable Extension",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "triceps_06",
+    "exercise": "EZ-Bar Skull Crusher",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "triceps_07",
+    "exercise": "Close-Grip Bench Press",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "triceps_08",
+    "exercise": "Parallel-Bar Triceps Dips",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "triceps_09",
+    "exercise": "Dumbbell Kickback",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "triceps_10",
+    "exercise": "Single-Arm Cable Pushdown",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "shoulders_01",
+    "exercise": "Seated Dumbbell Shoulder Press",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "shoulders_02",
+    "exercise": "Barbell Overhead Press",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "shoulders_03",
+    "exercise": "Machine Shoulder Press",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "shoulders_04",
+    "exercise": "Dumbbell Lateral Raise",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "shoulders_05",
+    "exercise": "Cable Lateral Raise",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "shoulders_06",
+    "exercise": "Dumbbell Front Raise",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "shoulders_07",
+    "exercise": "Arnold Press",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "shoulders_08",
+    "exercise": "Reverse Pec Deck Fly",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "shoulders_09",
+    "exercise": "Rope Face Pull",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "shoulders_10",
+    "exercise": "Bent-Over Rear Delt Fly",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "legs_01",
+    "exercise": "Barbell Squat",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "legs_02",
+    "exercise": "Leg Press",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "legs_03",
+    "exercise": "Leg Extension",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "legs_04",
+    "exercise": "Seated Leg Curl",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "legs_05",
+    "exercise": "Lying Leg Curl",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "legs_06",
+    "exercise": "Romanian Deadlift",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "legs_07",
+    "exercise": "Walking Lunges",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "legs_08",
+    "exercise": "Bulgarian Split Squat",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "legs_09",
+    "exercise": "Standing Calf Raise",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "legs_10",
+    "exercise": "Seated Calf Raise",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "abs_01",
+    "exercise": "Crunches",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "abs_02",
+    "exercise": "Reverse Crunches",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "abs_03",
+    "exercise": "Lying Leg Raises",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "abs_04",
+    "exercise": "Hanging Knee Raises",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "abs_05",
+    "exercise": "Cable Crunches",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "abs_06",
+    "exercise": "Russian Twists",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "abs_07",
+    "exercise": "Forearm Plank",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "abs_08",
+    "exercise": "Bicycle Crunches",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  },
+  {
+    "id": "dead_hang_01",
+    "exercise": "Dead Hang",
+    "status": "missing ? no source or licence has been verified",
+    "candidates": []
+  }
+]

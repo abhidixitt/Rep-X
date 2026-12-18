@@ -1,0 +1,28 @@
+{
+  "Monday": [
+    "Legs",
+    "Shoulders"
+  ],
+  "Tuesday": [
+    "Back",
+    "Biceps"
+  ],
+  "Wednesday": [
+    "Chest",
+    "Triceps"
+  ],
+  "Thursday": [
+    "Shoulders",
+    "Abs"
+  ],
+  "Friday": [
+    "Back",
+    "Biceps"
+  ],
+  "Saturday": [
+    "Chest",
+    "Triceps"
+  ],
+  "Sunday": [],
+  "daily_exercise": "Dead Hang"
+}

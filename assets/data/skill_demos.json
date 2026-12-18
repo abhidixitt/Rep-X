@@ -1,0 +1,164 @@
+{
+  "pull_up": {
+    "asset": "assets/sourced_skill_gifs/pull_up.gif",
+    "credit": "Extremistpullup · Wikimedia Commons · CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pullup.gif",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "url": "https://fitnessprogramer.com/wp-content/uploads/2021/02/Pull-up.gif",
+    "provider": "FitnessProgramer",
+    "anatomyGif": true
+  },
+  "push_up": {
+    "asset": "assets/sourced_skill_gifs/push_up.gif",
+    "credit": "CDC · Public domain · GIF excerpt",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muscle_Strengthening_at_Home_-_Push-ups.webm",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Muscle_Strengthening_at_Home_-_Push-ups.webm#Licensing",
+    "changes": "Cropped and looped. The lowering segment is played in reverse for the return.",
+    "url": "https://fitnessprogramer.com/wp-content/uploads/2021/02/Push-Up.gif",
+    "provider": "FitnessProgramer",
+    "anatomyGif": true,
+    "publisherPage": "https://fitnessprogramer.com/exercise/push-up/"
+  },
+  "inverted_row": {
+    "url": "https://fitnessprogramer.com/wp-content/uploads/2021/06/Inverted-Row.gif",
+    "provider": "FitnessProgramer",
+    "anatomyGif": true,
+    "publisherPage": "https://fitnessprogramer.com/exercise/inverted-row/"
+  },
+  "assisted_pull_up": {
+    "url": "https://gmb.io/pull-ups/",
+    "provider": "GMB Fitness"
+  },
+  "negative_pull_up": {
+    "url": "https://fitnessprogramer.com/wp-content/uploads/2025/05/eccentric-pull-up-female.gif",
+    "provider": "FitnessProgramer",
+    "anatomyGif": true,
+    "publisherPage": "https://fitnessprogramer.com/exercise/eccentric-pull-up/"
+  },
+  "planche_lean": {
+    "url": "https://gmb.io/planche/",
+    "provider": "GMB Fitness"
+  },
+  "frog_stand": {
+    "url": "https://fitnessprogramer.com/wp-content/uploads/2023/06/Frog-Stand-1.gif",
+    "provider": "FitnessProgramer",
+    "anatomyGif": true,
+    "publisherPage": "https://fitnessprogramer.com/exercise/frog-stand/"
+  },
+  "tuck_planche": {
+    "url": "https://gmb.io/planche/",
+    "provider": "GMB Fitness"
+  },
+  "straddle_planche": {
+    "url": "https://fitnessprogramer.com/wp-content/uploads/2021/02/Straddle-Planche.gif",
+    "provider": "FitnessProgramer",
+    "anatomyGif": true,
+    "publisherPage": "https://fitnessprogramer.com/exercise/straddle-planche/"
+  },
+  "full_planche": {
+    "url": "https://gmb.io/planche/",
+    "provider": "GMB Fitness"
+  },
+  "muscle_up": {
+    "asset": "assets/sourced_skill_gifs/muscle_up.gif",
+    "credit": "Extremistpullup · Wikimedia Commons · Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muscle-up.gif",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Muscle-up.gif#Licensing",
+    "url": "https://fitnessprogramer.com/wp-content/uploads/2021/05/Muscle-up-vertical-bar.gif",
+    "provider": "FitnessProgramer",
+    "anatomyGif": true,
+    "publisherPage": "https://fitnessprogramer.com/exercise/muscle-up/"
+  },
+  "active_hang": {
+    "url": "https://fitnessprogramer.com/wp-content/uploads/2022/01/Scapula-Pull-up.gif",
+    "provider": "FitnessProgramer",
+    "anatomyGif": true,
+    "publisherPage": "https://fitnessprogramer.com/exercise/scapula-pull-up/"
+  },
+  "high_pull": {
+    "url": "https://blog.calimove.com/2026/09/14/muscle-up-progression-guide/",
+    "provider": "Cali Move"
+  },
+  "muscleup_transition": {
+    "url": "https://blog.calimove.com/2026/09/14/muscle-up-progression-guide/",
+    "provider": "Cali Move"
+  },
+  "elbow_lever": {
+    "url": "https://www.youtube.com/watch?v=yJqW3Xh253E",
+    "provider": "Hybrid Calisthenics"
+  },
+  "wrist_setup": {
+    "url": "https://www.youtube.com/watch?v=yJqW3Xh253E",
+    "provider": "Hybrid Calisthenics"
+  },
+  "elbow_straddle": {
+    "url": "https://calisthenicsprogressions.com/guides/elbow-lever",
+    "provider": "Calisthenics Progressions"
+  },
+  "elbow_one_leg": {
+    "url": "https://www.youtube.com/watch?v=fMlg01boV3w",
+    "provider": "RahulSthetic"
+  },
+  "freestanding_handstand": {
+    "url": "https://fitnessprogramer.com/wp-content/uploads/2021/02/handstand-holds.gif",
+    "provider": "FitnessProgramer",
+    "anatomyGif": true,
+    "publisherPage": "https://fitnessprogramer.com/exercise/handstand/"
+  },
+  "handstand_exit": {
+    "url": "https://gmb.io/freestanding-handstand/",
+    "provider": "GMB Fitness"
+  },
+  "wall_handstand": {
+    "url": "https://gmb.io/handstand/",
+    "provider": "GMB Fitness"
+  },
+  "wall_shift": {
+    "url": "https://gmb.io/handstand/",
+    "provider": "GMB Fitness"
+  },
+  "handstand_shift": {
+    "url": "https://handstandfactory.com/podcast/s1ep15-one-arm-handstand/",
+    "provider": "Handstand Factory"
+  },
+  "one_arm_balance": {
+    "url": "https://handstandfactory.com/podcast/s1ep15-one-arm-handstand/",
+    "provider": "Handstand Factory"
+  },
+  "one_arm_handstand": {
+    "url": "https://handstandfactory.com/podcast/s1ep15-one-arm-handstand/",
+    "provider": "Handstand Factory"
+  },
+  "one_arm_pull_up": {
+    "asset": "assets/sourced_skill_gifs/one_arm_pull_up.gif",
+    "credit": "Extremistpullup · Wikimedia Commons · Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Onearmpullup.gif",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Onearmpullup.gif#Licensing"
+  },
+  "wall_pushup": {
+    "asset": "assets/sourced_skill_gifs/wall_pushup.gif",
+    "credit": "CDC · Public domain · GIF excerpt",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muscle_Strengthening_at_Home_-_Push-ups.webm",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Muscle_Strengthening_at_Home_-_Push-ups.webm#Licensing",
+    "url": "https://fitnessprogramer.com/wp-content/uploads/2021/04/Wall-Push-ups.gif",
+    "provider": "FitnessProgramer",
+    "anatomyGif": true,
+    "publisherPage": "https://fitnessprogramer.com/exercise/wall-push-up/"
+  },
+  "incline_pushup": {
+    "url": "https://fitnessprogramer.com/wp-content/uploads/2021/06/Incline-Push-Up.gif",
+    "provider": "FitnessProgramer",
+    "anatomyGif": true,
+    "publisherPage": "https://fitnessprogramer.com/exercise/incline-push-up/"
+  },
+  "knee_pushup": {
+    "asset": "assets/sourced_skill_gifs/knee_pushup.gif",
+    "credit": "CDC · Public domain · GIF excerpt",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muscle_Strengthening_at_Home_-_Push-ups.webm",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Muscle_Strengthening_at_Home_-_Push-ups.webm#Licensing",
+    "url": "https://fitnessprogramer.com/wp-content/uploads/2022/01/Kneeling-Push-up.gif",
+    "provider": "FitnessProgramer",
+    "anatomyGif": true,
+    "publisherPage": "https://fitnessprogramer.com/exercise/kneeling-push-up/"
+  }
+}

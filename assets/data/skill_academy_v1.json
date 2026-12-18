@@ -1,0 +1,2621 @@
+{
+  "version": 2,
+  "localeCodes": [
+    "en",
+    "hi",
+    "hinglish"
+  ],
+  "verifiedPublishedSkills": 7,
+  "defaults": {
+    "breathing": {
+      "en": "Breathe steadily. Do not hold your breath through a long set.",
+      "hi": "लगातार साँस लें। लंबे सेट में साँस न रोकें।",
+      "hinglish": "Steady saans lo. Long set mein saans mat roko."
+    },
+    "warmup": {
+      "en": [
+        "Move the shoulders gently.",
+        "Warm the wrists with easy circles and light loading.",
+        "Start with an easier version of the skill."
+      ],
+      "hi": [
+        "कंधों को हल्के चलाएँ।",
+        "कलाई को हल्के सर्कल और आसान लोड से वार्म करें।",
+        "स्किल के आसान रूप से शुरू करें।"
+      ],
+      "hinglish": [
+        "Shoulders gently move karo.",
+        "Wrists ko easy circles aur light load se warm karo.",
+        "Skill ke easier version se start karo."
+      ]
+    },
+    "mobility_prep": {
+      "en": "Use comfortable, pain-free movement. Do not force a joint into its end range.",
+      "hi": "आरामदायक, दर्द-रहित मूवमेंट करें। जोड़ को आखिरी रेंज तक ज़बरदस्ती न ले जाएँ।",
+      "hinglish": "Comfortable, pain-free movement karo. Joint ko end range tak force mat karo."
+    },
+    "rest": {
+      "en": "Rest until breathing and control return. Take more rest when form is not steady.",
+      "hi": "साँस और कंट्रोल सामान्य होने तक आराम करें। फॉर्म स्थिर न हो तो और आराम लें।",
+      "hinglish": "Saans aur control normal hone tak rest lo. Form stable na ho to aur rest lo."
+    },
+    "frequency": {
+      "en": "Start with 2–3 non-consecutive practice days only if your joints feel well. High-risk work needs coach guidance.",
+      "hi": "जोड़ ठीक लगें तभी हफ्ते में 2–3 अलग दिनों पर अभ्यास करें। कठिन स्किल के लिए कोच की मदद लें।",
+      "hinglish": "Joints theek hon tabhi hafte mein 2–3 alag din practice karo. High-risk skill ke liye coach lo."
+    },
+    "plateau": {
+      "en": "Return to the last comfortable step. Reduce effort or practice volume, review your setup and build control before trying again.",
+      "hi": "आखिरी आरामदायक स्टेप पर लौटें। मेहनत या अभ्यास घटाएँ, सेटअप जाँचें और फिर प्रयास से पहले कंट्रोल बनाएं।",
+      "hinglish": "Last comfortable step par aao. Effort/practice kam karo, setup check karo, phir control build karke try karo."
+    },
+    "recovery": {
+      "en": "Leave a recovery day between hard sessions for the same joints. Reduce practice if soreness changes how you move.",
+      "hi": "एक ही जोड़ की कठिन ट्रेनिंग के बीच रिकवरी दिन रखें। soreness से मूवमेंट बदले तो अभ्यास घटाएँ।",
+      "hinglish": "Same joints ki hard training ke beech recovery day rakho. Soreness se movement badle to practice kam karo."
+    },
+    "stop_signals": {
+      "en": [
+        "Stop for sharp pain, numbness, dizziness or unusual weakness.",
+        "Stop if you lose control or cannot exit safely.",
+        "Do not train through symptoms. This guide does not diagnose health problems."
+      ],
+      "hi": [
+        "तेज़ दर्द, सुन्नपन, चक्कर या असामान्य कमजोरी हो तो रुकें।",
+        "कंट्रोल खोने या सुरक्षित न निकल पाने पर रुकें।",
+        "लक्षणों के साथ ट्रेन न करें। यह गाइड बीमारी की जाँच नहीं करती।"
+      ],
+      "hinglish": [
+        "Sharp pain, numbness, chakkar ya unusual weakness ho to stop karo.",
+        "Control lose ho ya safely exit na ho to stop karo.",
+        "Symptoms ke saath train mat karo. Yeh guide diagnosis nahi karti."
+      ]
+    }
+  },
+  "skills": [
+    {
+      "id": "pull_up",
+      "name": "Pull-Up",
+      "alternativeNames": [
+        "Strict pull-up"
+      ],
+      "category": "Pulling",
+      "difficulty": "Beginner",
+      "risk": "standard",
+      "equipment": [
+        "Pull-up bar",
+        "Optional band"
+      ],
+      "sourceIds": [
+        "calimove_pullup_2024",
+        "gmb_pullup"
+      ],
+      "content": {
+        "intro": {
+          "en": "Lift your body until your chin clears a bar. Use supported pulling if you cannot do one yet.",
+          "hi": "बार के ऊपर ठुड्डी तक शरीर उठाएँ। अभी रेप न हो तो सहारे वाला पुल करें।",
+          "hinglish": "Body ko bar ke upar chin tak uthao. Abhi rep na ho to supported pull karo."
+        },
+        "appearance": {
+          "en": "Hang steadily, pull without swinging, then lower under control.",
+          "hi": "स्थिर होकर लटकें, झूले बिना खींचें और कंट्रोल से नीचे आएँ।",
+          "hinglish": "Stable hang lo, bina swing pull karo, phir control se neeche aao."
+        },
+        "benefits": {
+          "en": [
+            "Builds upper-body pulling skill.",
+            "Practises grip and body control."
+          ],
+          "hi": [
+            "ऊपरी शरीर की पुलिंग स्किल बनती है।",
+            "ग्रिप और बॉडी कंट्रोल का अभ्यास होता है।"
+          ],
+          "hinglish": [
+            "Upper-body pulling skill banti hai.",
+            "Grip aur body control practice hota hai."
+          ]
+        },
+        "primary_muscles": {
+          "en": [
+            "Latissimus dorsi",
+            "Elbow flexors"
+          ],
+          "hi": [
+            "लैट्स (पीठ)",
+            "कोहनी मोड़ने वाली मांसपेशियाँ"
+          ],
+          "hinglish": [
+            "Lats (back)",
+            "Elbow flexors"
+          ]
+        },
+        "supporting_muscles": {
+          "en": [
+            "Upper back",
+            "Forearms and grip",
+            "Core"
+          ],
+          "hi": [
+            "ऊपरी पीठ",
+            "फोरआर्म और ग्रिप",
+            "कोर"
+          ],
+          "hinglish": [
+            "Upper back",
+            "Forearms/grip",
+            "Core"
+          ]
+        },
+        "equipment_detail": {
+          "en": "Use a stable, properly installed bar. A band is optional and needs a secure anchor.",
+          "hi": "मज़बूती से लगा स्थिर बार लें। बैंड वैकल्पिक है और उसका एंकर सुरक्षित होना चाहिए।",
+          "hinglish": "Properly installed stable bar lo. Band optional hai; anchor secure hona chahiye."
+        },
+        "alternatives": {
+          "en": "Use a low bar for body rows or a gym-assisted pull-up machine. Avoid unstable furniture.",
+          "hi": "बॉडी रो के लिए नीचा बार या जिम की सहायता मशीन लें। अस्थिर फर्नीचर न लें।",
+          "hinglish": "Body rows ke liye low bar ya gym assisted machine use karo. Unstable furniture nahi."
+        },
+        "beginner_start": {
+          "en": "Begin with comfortable hangs and feet-assisted rows. If no safe bar is available, use a stable gym machine.",
+          "hi": "आरामदायक हैंग और पैरों के सहारे रो से शुरू करें। सुरक्षित बार न हो तो जिम मशीन लें।",
+          "hinglish": "Comfortable hangs aur feet-assisted rows se start karo. Safe bar na ho to gym machine lo."
+        },
+        "prerequisites": {
+          "en": "Hang comfortably, control a row or assisted pull, and lower without dropping. No single rep number proves readiness.",
+          "hi": "आराम से लटकें, रो या सहारा पुल कंट्रोल करें और गिरने की बजाय धीरे नीचे आएँ। कोई एक रेप संख्या तैयारी तय नहीं करती।",
+          "hinglish": "Comfortably hang, row/assisted pull control karo, aur drop nahi—dheere lower karo. Fixed reps readiness prove nahi karte."
+        },
+        "mobility": {
+          "en": "Shoulders should reach overhead without pinching. Use a comfortable grip; do not force pain.",
+          "hi": "कंधे बिना चुभन के ऊपर जाएँ। आरामदायक पकड़ रखें; दर्द ज़बरदस्ती न सहें।",
+          "hinglish": "Shoulders bina pinch overhead jaayein. Comfortable grip lo; pain force mat karo."
+        },
+        "control": {
+          "en": "Keep legs quiet and avoid repeated swinging. A small natural body movement is fine.",
+          "hi": "पैर स्थिर रखें और बार-बार झूलने से बचें। थोड़ा स्वाभाविक मूवमेंट ठीक है।",
+          "hinglish": "Legs still rakho, repeated swing mat karo. Thoda natural movement theek hai."
+        },
+        "readiness": {
+          "en": "Try one assisted rep and a slow lower. If you cannot control both, return to rows or hangs. Pain blocks progression.",
+          "hi": "एक सहारा रेप और धीमी lowering जाँचें। दोनों कंट्रोल न हों तो रो या हैंग पर लौटें। दर्द हो तो आगे न बढ़ें।",
+          "hinglish": "Ek assisted rep aur slow lower check karo. Control na ho to rows/hangs par aao. Pain ho to advance mat karo."
+        },
+        "steps": {
+          "en": [
+            "Take a comfortable overhand grip.",
+            "Set shoulders gently and keep the legs still.",
+            "Pull elbows toward the ribs until the chin clears the bar; do not reach with the neck.",
+            "Lower smoothly to a comfortable hang."
+          ],
+          "hi": [
+            "आरामदायक ओवरहैंड पकड़ लें।",
+            "कंधे हल्के सेट करें और पैर स्थिर रखें।",
+            "गर्दन आगे किए बिना ठुड्डी बार पार होने तक कोहनी पसलियों की ओर खींचें।",
+            "आरामदायक हैंग तक धीरे नीचे आएँ।"
+          ],
+          "hinglish": [
+            "Comfortable overhand grip lo.",
+            "Shoulders gently set karo, legs still.",
+            "Neck aage kiye bina chin bar clear hone tak elbows ribs ki taraf kheecho.",
+            "Comfortable hang tak smoothly lower karo."
+          ]
+        },
+        "supporting_exercises": {
+          "en": [
+            "Body rows",
+            "Scapular pulls",
+            "Band-assisted pull-ups",
+            "Easy hangs"
+          ],
+          "hi": [
+            "बॉडी रो",
+            "स्कैपुलर पुल",
+            "बैंड-सहायता पुल-अप",
+            "आसान हैंग"
+          ],
+          "hinglish": [
+            "Body rows",
+            "Scapular pulls",
+            "Band-assisted pull-ups",
+            "Easy hangs"
+          ]
+        },
+        "practice": {
+          "en": "Start with 2–4 easy sets of 3–8 assisted reps or 5–15 second hangs. Stop while control is good.",
+          "hi": "3–8 सहारा रेप या 5–15 सेकंड हैंग के 2–4 आसान सेट करें। कंट्रोल बना हो तभी रोकें।",
+          "hinglish": "3–8 assisted reps ya 5–15 second hangs ke 2–4 easy sets. Control bana ho tab stop karo."
+        },
+        "mistakes": {
+          "en": [
+            "Kicking to finish a rep.",
+            "Shrugging shoulders toward the ears.",
+            "Dropping quickly from the top."
+          ],
+          "hi": [
+            "रेप पूरा करने के लिए पैर मारना।",
+            "कंधों को कानों तक चढ़ाना।",
+            "ऊपर से तेज़ी से गिरना।"
+          ],
+          "hinglish": [
+            "Rep ke liye kick karna.",
+            "Shoulders ko kaan tak chadhana.",
+            "Top se jaldi drop hona."
+          ]
+        },
+        "corrections": {
+          "en": "Use assistance that keeps the whole rep smooth. Practise a slow, controlled lower.",
+          "hi": "ऐसा सहारा लें जिससे पूरा रेप स्मूद हो। धीरे कंट्रोल से नीचे आने का अभ्यास करें।",
+          "hinglish": "Aisi assistance lo jisse poora rep smooth ho. Slow controlled lowering practice karo."
+        },
+        "advancement": {
+          "en": "Move up after repeated controlled, pain-free reps across sessions. Keep a safe exit from the bar.",
+          "hi": "कई सेशन तक कंट्रोल्ड, दर्द-रहित रेप के बाद आगे बढ़ें। बार से सुरक्षित उतरना सीखें।",
+          "hinglish": "Kai sessions tak controlled pain-free reps ke baad advance karo. Bar se safe exit rakho."
+        },
+        "easier": {
+          "en": "Feet-assisted rows, band-assisted pulls or machine-assisted pulls.",
+          "hi": "पैरों से सहारा रो, बैंड या मशीन-सहायता पुल।",
+          "hinglish": "Feet-assisted rows, band pulls ya machine-assisted pulls."
+        },
+        "harder": {
+          "en": "Strict chest-to-bar and archer variations require more strength. One-arm work is a separate advanced pathway.",
+          "hi": "सख्त चेस्ट-टू-बार और आर्चर वैरिएशन अधिक ताकत माँगते हैं। वन-आर्म अलग एडवांस्ड रास्ता है।",
+          "hinglish": "Strict chest-to-bar aur archer variations ko zyada strength chahiye. One-arm alag advanced pathway hai."
+        },
+        "safety": {
+          "en": "Check the bar and its installation. Step down; do not jump from height. Stop if grip or shoulder control fails.",
+          "hi": "बार और उसकी फिटिंग जाँचें। नीचे उतरें; ऊँचाई से न कूदें। ग्रिप या कंधा कंट्रोल बिगड़े तो रुकें।",
+          "hinglish": "Bar/fitting check karo. Step down, height se jump nahi. Grip ya shoulder control bigde to stop."
+        }
+      },
+      "stages": [
+        {
+          "id": "row",
+          "title": {
+            "en": "Incline body row",
+            "hi": "इन्क्लाइन बॉडी रो",
+            "hinglish": "Incline body row"
+          },
+          "level": "Foundation",
+          "demo": "inverted_row",
+          "focus": {
+            "en": "Build back and arm strength with some bodyweight supported.",
+            "hi": "शरीर को सहारा देकर पीठ और बाँहों की ताकत बनाएँ।",
+            "hinglish": "Body ko support dekar back aur arm strength banao."
+          },
+          "steps": {
+            "en": "Use a secure low bar or suspension trainer. Keep your body straight, bend your elbows and bring your chest toward the bar. Lower slowly. Bend your knees or raise the bar to make it easier.",
+            "hi": "मज़बूत नीची बार या सस्पेंशन ट्रेनर लें। शरीर सीधा रखें, कोहनी मोड़कर छाती बार की ओर लाएँ। धीरे नीचे आएँ। आसान करने के लिए घुटने मोड़ें या बार ऊँची रखें।",
+            "hinglish": "Secure low bar ya suspension trainer use karo. Body seedhi, elbows bend karke chest bar ki taraf lao. Dheere lower. Easy ke liye knees bend ya bar upar."
+          },
+          "mistake": {
+            "en": "Letting the hips sag or using a short range.",
+            "hi": "कूल्हे नीचे छोड़ना या आधा रेप करना।",
+            "hinglish": "Hips sag ya half reps."
+          },
+          "criteria": {
+            "en": "Complete three sets of 10 smooth full-range rows.",
+            "hi": "पूरी रेंज में 10 स्मूद रो के तीन सेट करें।",
+            "hinglish": "Full range mein 10 smooth rows ke 3 sets."
+          },
+          "goal": {
+            "en": "3 sets x 10 reps",
+            "hi": "3 सेट x 10 रेप",
+            "hinglish": "3 sets x 10 reps"
+          },
+          "unlock": {
+            "en": "Move to Stage 2 after all three sets reach 10 clean reps in two sessions. Keep the bar stable and stop if the setup hurts or slips.",
+            "hi": "दो सेशन में तीनों सेट के 10 साफ रेप होने पर स्टेज 2 पर जाएँ। बार मज़बूत हो; दर्द या फिसलन हो तो रुकें।",
+            "hinglish": "Do sessions mein 3 sets x 10 clean reps ke baad Stage 2. Bar stable ho; pain ya slip ho to stop."
+          }
+        },
+        {
+          "id": "assisted",
+          "title": {
+            "en": "Foot-assisted pull-up",
+            "hi": "पैरों की मदद वाला पुल-अप",
+            "hinglish": "Foot-assisted pull-up"
+          },
+          "level": "Foundation",
+          "demo": "assisted_pull_up",
+          "focus": {
+            "en": "Practise the full pull-up path while your feet take some load.",
+            "hi": "पैरों का थोड़ा सहारा लेकर पूरा पुल-अप रास्ता सीखें।",
+            "hinglish": "Feet ki thodi help ke saath full pull-up path practice karo."
+          },
+          "steps": {
+            "en": "Use a secure low bar, a rated band or an assisted machine. Pull without kicking. Keep enough help to return slowly.",
+            "hi": "मज़बूत नीची बार, सही बैंड या असिस्टेड मशीन लें। किक किए बिना खींचें। धीरे लौटने लायक सहारा रखें।",
+            "hinglish": "Secure low bar, rated band ya assisted machine. Kick kiye bina pull karo; dheere return ke liye help rakho."
+          },
+          "mistake": {
+            "en": "Pushing hard with the legs or dropping from the top.",
+            "hi": "पैरों से ज़ोर लगाना या ऊपर से गिरना।",
+            "hinglish": "Legs se zyada push ya top se drop."
+          },
+          "criteria": {
+            "en": "Perform full-range reps with the same assistance and a controlled return.",
+            "hi": "एक ही सहारे से पूरी रेंज करें और धीरे वापस आएँ।",
+            "hinglish": "Same assistance, full range aur controlled return."
+          },
+          "goal": {
+            "en": "3 sets x 8-10 reps",
+            "hi": "3 सेट x 8–10 रेप",
+            "hinglish": "3 sets x 8-10 reps"
+          },
+          "unlock": {
+            "en": "Reduce assistance only after three sets of 8-10 clean reps in two sessions, with no kicking and a controlled lower.",
+            "hi": "दो सेशन में बिना किक तीन सेट में 8–10 साफ रेप और कंट्रोल से नीचे आने के बाद ही सहारा घटाएँ।",
+            "hinglish": "Do sessions mein no-kick 3 sets x 8-10 clean reps aur controlled lower ke baad hi help kam karo."
+          }
+        },
+        {
+          "id": "eccentric",
+          "title": {
+            "en": "Controlled negative",
+            "hi": "कंट्रोल्ड नेगेटिव",
+            "hinglish": "Controlled negative"
+          },
+          "level": "Building",
+          "demo": "negative_pull_up",
+          "focus": {
+            "en": "Practise only a small amount of controlled lowering.",
+            "hi": "थोड़ी मात्रा में कंट्रोल से नीचे आने का अभ्यास करें।",
+            "hinglish": "Thoda controlled lowering practice karo."
+          },
+          "steps": {
+            "en": "Use a stable step to reach the top. Lower for about three seconds at first. Step down and reset between single reps. Keep assisted reps if you cannot control the descent.",
+            "hi": "मज़बूत स्टेप से ऊपर पहुँचें। शुरुआत में लगभग तीन सेकंड में नीचे आएँ। हर रेप के बीच स्टेप से उतरकर आराम करें। नीचे आना कंट्रोल न हो तो सहारे वाले रेप करें।",
+            "hinglish": "Stable step se top par jao. Shuru mein lagbhag 3 sec mein lower. Har single rep ke beech utro aur reset. Control na ho to assisted reps karo."
+          },
+          "mistake": {
+            "en": "Doing many hard negatives or dropping through the last part.",
+            "hi": "बहुत कठिन नेगेटिव करना या अंत में गिरना।",
+            "hinglish": "Bahut hard negatives ya end mein drop."
+          },
+          "criteria": {
+            "en": "Complete two or three single reps with a smooth three-second lower; stop if you drop.",
+            "hi": "दो या तीन अलग रेप में तीन सेकंड में स्मूद नीचे आएँ; गिरें तो रोकें।",
+            "hinglish": "2-3 single reps mein smooth 3-sec lower; drop ho to stop."
+          },
+          "goal": {
+            "en": "2 sets of 3 single reps x 3-second lowering",
+            "hi": "2–3 अलग रेप x 3 सेकंड नीचे आना",
+            "hinglish": "2 sets of 3 single reps x 3 sec lowering"
+          },
+          "unlock": {
+            "en": "Try a strict pull-up only if you can start from a secure hang, reach the top safely and lower without dropping. Do not train negatives to failure.",
+            "hi": "सुरक्षित हैंग, सुरक्षित ऊपर पहुँच और बिना गिरे नीचे आने पर ही सख्त पुल-अप आज़माएँ। नेगेटिव में थककर फेल न हों।",
+            "hinglish": "Secure hang, safe top aur bina drop lower ho tab strict pull-up try. Negatives failure tak mat karo."
+          }
+        },
+        {
+          "id": "strict",
+          "title": {
+            "en": "First strict pull-up",
+            "hi": "पहला सख्त पुल-अप",
+            "hinglish": "First strict pull-up"
+          },
+          "level": "Skill",
+          "demo": "pull_up",
+          "focus": {
+            "en": "Join the full pull and controlled return without a kick.",
+            "hi": "बिना किक पूरा पुल और कंट्रोल वापसी करें।",
+            "hinglish": "Bina kick full pull aur controlled return jodo."
+          },
+          "steps": {
+            "en": "Start from a secure hang. Brace gently, pull your elbows toward your ribs and bring your chin above the bar without reaching your neck. Lower smoothly and rest fully between attempts.",
+            "hi": "सुरक्षित हैंग से शुरू करें। शरीर कसें, कोहनी पसलियों की ओर खींचें और गर्दन आगे किए बिना ठोड़ी बार के ऊपर लाएँ। धीरे नीचे आएँ और प्रयासों के बीच पूरा आराम करें।",
+            "hinglish": "Secure hang se shuru. Body brace, elbows ribs ki taraf. Neck aage kiye bina chin bar ke upar; smoothly lower aur full rest."
+          },
+          "mistake": {
+            "en": "Kicking, craning the neck or dropping into the bottom.",
+            "hi": "किक करना, गर्दन आगे करना या नीचे गिरना।",
+            "hinglish": "Kick, neck crane ya bottom par drop."
+          },
+          "criteria": {
+            "en": "Build gradually toward three sets of three to five clean reps. Each rep should stay pain-free and controlled.",
+            "hi": "धीरे-धीरे तीन सेट में तीन से पाँच साफ रेप तक बढ़ें। हर रेप दर्द बिना और कंट्रोल में हो।",
+            "hinglish": "Dheere 3 sets x 3-5 clean reps tak build. Har rep pain-free aur controlled."
+          },
+          "goal": {
+            "en": "Build to 3 sets x 3-5 reps",
+            "hi": "3 सेट x 3–5 रेप तक बढ़ें",
+            "hinglish": "3 sets x 3-5 reps tak build"
+          },
+          "unlock": {
+            "en": "This is the target skill. Add reps slowly and do not test maximum reps while tired. Rep goals are practice targets, not medical tests.",
+            "hi": "यह लक्ष्य कौशल है। रेप धीरे बढ़ाएँ और थकान में अधिकतम रेप न जाँचें। रेप लक्ष्य अभ्यास के लिए हैं, मेडिकल जाँच नहीं।",
+            "hinglish": "Yahi target skill hai. Reps dheere badhao; tired hokar max test nahi. Rep goal practice ke liye hai, medical test nahi."
+          }
+        }
+      ],
+      "demoAction": "pull_up"
+    },
+    {
+      "id": "planche",
+      "name": "Planche",
+      "alternativeNames": [
+        "Full planche",
+        "Straight-arm planche"
+      ],
+      "category": "Pushing",
+      "difficulty": "Advanced",
+      "risk": "high",
+      "equipment": [
+        "Floor",
+        "Stable parallettes optional"
+      ],
+      "sourceIds": [
+        "calimove_planche_2026",
+        "gmb_planche_video"
+      ],
+      "content": {
+        "intro": {
+          "en": "A straight-arm balance with the body horizontal above the hands. It is an advanced goal, not a beginner test.",
+          "hi": "सीधे हाथों पर शरीर को क्षैतिज रखने वाला बैलेंस। यह एडवांस्ड लक्ष्य है, शुरुआती टेस्ट नहीं।",
+          "hinglish": "Straight arms par body horizontal balance hoti hai. Advanced goal hai, beginner test nahi."
+        },
+        "appearance": {
+          "en": "Shoulders lean forward of wrists, elbows stay straight and the body forms a firm line.",
+          "hi": "कंधे कलाई से आगे, कोहनी सीधी और शरीर मजबूत लाइन में रहता है।",
+          "hinglish": "Shoulders wrists se aage, elbows straight, body firm line mein."
+        },
+        "benefits": {
+          "en": [
+            "Practises straight-arm pushing strength.",
+            "Develops whole-body tension and balance."
+          ],
+          "hi": [
+            "सीधे हाथों की पुशिंग ताकत का अभ्यास।",
+            "पूरे शरीर का तनाव और बैलेंस बनता है।"
+          ],
+          "hinglish": [
+            "Straight-arm pushing strength practice hoti hai.",
+            "Full-body tension aur balance banta hai."
+          ]
+        },
+        "primary_muscles": {
+          "en": [
+            "Front shoulders",
+            "Chest",
+            "Triceps"
+          ],
+          "hi": [
+            "सामने के कंधे",
+            "छाती",
+            "ट्राइसेप्स"
+          ],
+          "hinglish": [
+            "Front shoulders",
+            "Chest",
+            "Triceps"
+          ]
+        },
+        "supporting_muscles": {
+          "en": [
+            "Wrists and forearms",
+            "Core and glutes",
+            "Upper back"
+          ],
+          "hi": [
+            "कलाई और फोरआर्म",
+            "कोर और ग्लूट्स",
+            "ऊपरी पीठ"
+          ],
+          "hinglish": [
+            "Wrists/forearms",
+            "Core/glutes",
+            "Upper back"
+          ]
+        },
+        "equipment_detail": {
+          "en": "Use a clear floor or stable parallettes. Parallettes change wrist angle but do not remove the high load.",
+          "hi": "खाली फर्श या स्थिर पैरेलट्स लें। पैरेलट्स कलाई का कोण बदलते हैं, अधिक लोड खत्म नहीं करते।",
+          "hinglish": "Clear floor ya stable parallettes lo. Parallettes wrist angle badalte hain, load kam nahi karte."
+        },
+        "alternatives": {
+          "en": "Practise a small feet-down lean on the floor or with hands on a stable raised surface.",
+          "hi": "पैर नीचे रखकर छोटा लीन करें या हाथ स्थिर ऊँची सतह पर रखें।",
+          "hinglish": "Feet-down small lean karo ya hands stable raised surface par rakho."
+        },
+        "beginner_start": {
+          "en": "Build comfortable push-ups, plank support and wrist tolerance. Begin with a small lean, not a full tuck hold.",
+          "hi": "आरामदायक पुश-अप, प्लैंक सपोर्ट और कलाई सहनशीलता बनाएं। छोटे लीन से शुरू करें, फुल टक से नहीं।",
+          "hinglish": "Push-ups, plank support, wrist tolerance banao. Small lean se start karo, full tuck se nahi."
+        },
+        "prerequisites": {
+          "en": "Controlled pushing and comfortable straight-arm wrist loading. No universal rep count proves readiness.",
+          "hi": "कंट्रोल्ड पुशिंग और आरामदायक सीधे-हाथ कलाई लोड चाहिए। कोई तय रेप तैयारी साबित नहीं करता।",
+          "hinglish": "Controlled pushing aur comfortable straight-arm wrist load chahiye. Fixed reps readiness prove nahi karte."
+        },
+        "mobility": {
+          "en": "Increase wrist extension gradually. Keep shoulders active and pain-free.",
+          "hi": "कलाई एक्सटेंशन धीरे बढ़ाएँ। कंधे सक्रिय और दर्द-रहित रखें।",
+          "hinglish": "Wrist extension gradually badhao. Shoulders active aur pain-free rakho."
+        },
+        "control": {
+          "en": "Push the floor away, gently tuck the hips and keep the chosen body shape steady.",
+          "hi": "फर्श दूर धकेलें, कूल्हे हल्के टक और चुना हुआ आकार स्थिर रखें।",
+          "hinglish": "Floor push away, hips halka tuck, chosen shape steady rakho."
+        },
+        "readiness": {
+          "en": "Check pain-free wrist loading, steady push-up support and the ability to stop before form breaks. Full planche needs experienced coaching.",
+          "hi": "दर्द-रहित कलाई लोड, स्थिर पुश-अप सपोर्ट और फॉर्म टूटने से पहले रुकना जाँचें। फुल प्लैंच के लिए अनुभवी कोच लें।",
+          "hinglish": "Pain-free wrist load, stable push-up support, form tootne se pehle stop check karo. Full planche ke liye experienced coach lo."
+        },
+        "steps": {
+          "en": [
+            "Warm the wrists gently and set hands on a stable surface.",
+            "Push tall through the shoulders.",
+            "Lean forward a small amount while keeping an easy shape.",
+            "Stop before shaking or discomfort changes your form."
+          ],
+          "hi": [
+            "कलाई हल्के वार्म करें और हाथ स्थिर सतह पर रखें।",
+            "कंधों से ऊपर धकेलें।",
+            "आसान आकार रखते हुए थोड़ा आगे झुकें।",
+            "कंपकंपी या परेशानी से फॉर्म बदलने से पहले रुकें।"
+          ],
+          "hinglish": [
+            "Wrists gently warm karke hands stable surface par rakho.",
+            "Shoulders se tall push karo.",
+            "Easy shape rakhkar thoda aage lean karo.",
+            "Shaking ya discomfort se form badle usse pehle stop karo."
+          ]
+        },
+        "supporting_exercises": {
+          "en": [
+            "Push-ups",
+            "Planche leans",
+            "Scapular push-ups",
+            "Hollow-body holds"
+          ],
+          "hi": [
+            "पुश-अप",
+            "प्लैंच लीन",
+            "स्कैपुलर पुश-अप",
+            "हॉलो-बॉडी होल्ड"
+          ],
+          "hinglish": [
+            "Push-ups",
+            "Planche leans",
+            "Scapular push-ups",
+            "Hollow holds"
+          ]
+        },
+        "practice": {
+          "en": "Use 3–5 short, easy leans or holds of 5–10 seconds. Do not make maximal attempts.",
+          "hi": "5–10 सेकंड के 3–5 छोटे आसान लीन या होल्ड करें। मैक्सिमम प्रयास न करें।",
+          "hinglish": "5–10 second ke 3–5 easy short leans/holds karo. Max attempts mat karo."
+        },
+        "mistakes": {
+          "en": [
+            "Leaning too far too soon.",
+            "Letting elbows bend or chest sink.",
+            "Continuing through wrist pain."
+          ],
+          "hi": [
+            "बहुत जल्दी बहुत आगे झुकना।",
+            "कोहनी मोड़ना या छाती गिराना।",
+            "कलाई दर्द में जारी रखना।"
+          ],
+          "hinglish": [
+            "Bahut jaldi zyada lean.",
+            "Elbows bend ya chest sink.",
+            "Wrist pain mein continue."
+          ]
+        },
+        "corrections": {
+          "en": "Reduce the lean, press actively and return to a pain-free range. Ask a coach to check advanced stages.",
+          "hi": "लीन घटाएँ, सक्रिय रूप से धकेलें और दर्द-रहित रेंज में लौटें। एडवांस्ड स्टेज कोच से जाँचें।",
+          "hinglish": "Lean kam karo, actively push karo, pain-free range par aao. Advanced stages coach se check karao."
+        },
+        "advancement": {
+          "en": "Advance after repeated clean holds at the current shape with no symptoms; use a coach for longer-lever stages.",
+          "hi": "मौजूदा आकार में बार-बार साफ़ होल्ड और लक्षण न हों तभी आगे बढ़ें; लंबे लीवर के लिए कोच लें।",
+          "hinglish": "Current shape mein repeated clean holds aur no symptoms ke baad advance. Long lever ke liye coach lo."
+        },
+        "easier": {
+          "en": "Incline support, feet-down lean or a short frog balance with a clear exit.",
+          "hi": "इनक्लाइन सपोर्ट, पैर नीचे लीन या साफ़ एग्ज़िट वाला छोटा फ्रॉग बैलेंस।",
+          "hinglish": "Incline support, feet-down lean ya clear exit wala short frog balance."
+        },
+        "harder": {
+          "en": "Advanced tuck, straddle and full planche or planche push-ups are specialist high-load work; use a coach.",
+          "hi": "एडवांस्ड टक, स्ट्रैडल, फुल प्लैंच और प्लैंच पुश-अप विशेषज्ञ उच्च-लोड अभ्यास हैं; कोच लें।",
+          "hinglish": "Advanced tuck, straddle, full planche/planche push-ups high-load specialist work hain; coach lo."
+        },
+        "safety": {
+          "en": "High wrist, elbow and shoulder demand. Keep early range small, use stable gear and do not train through pain. Full planche is advanced.",
+          "hi": "कलाई, कोहनी और कंधे पर भारी लोड। शुरुआती रेंज छोटी रखें, स्थिर उपकरण लें और दर्द में ट्रेन न करें। फुल प्लैंच एडवांस्ड है।",
+          "hinglish": "Wrist/elbow/shoulder par high load. Early range chhoti, stable gear, pain mein train nahi. Full planche advanced hai."
+        }
+      },
+      "stages": [
+        {
+          "id": "lean",
+          "title": {
+            "en": "Wrist preparation and planche lean",
+            "hi": "कलाई तैयारी और प्लैंच लीन",
+            "hinglish": "Wrist prep aur planche lean"
+          },
+          "level": "Foundation",
+          "focus": {
+            "en": "Introduce straight-arm loading gradually.",
+            "hi": "सीधे हाथों का लोड धीरे शुरू करें।",
+            "hinglish": "Straight-arm load gradually introduce karo."
+          },
+          "steps": {
+            "en": "Keep feet down, push tall and lean only a little. Return before discomfort.",
+            "hi": "पैर नीचे रखें, ऊपर धकेलें और थोड़ा झुकें। परेशानी से पहले लौटें।",
+            "hinglish": "Feet down rakho, tall push karke thoda lean. Discomfort se pehle return."
+          },
+          "mistake": {
+            "en": "Leaning too far or bending elbows.",
+            "hi": "बहुत आगे झुकना या कोहनी मोड़ना।",
+            "hinglish": "Zyada lean ya elbows bend."
+          },
+          "criteria": {
+            "en": "Repeat small, pain-free leans with stable wrists and elbows.",
+            "hi": "स्थिर कलाई-कोहनी से छोटे दर्द-रहित लीन दोहराएँ।",
+            "hinglish": "Stable wrists/elbows ke saath small pain-free leans repeat karo."
+          },
+          "goal": {
+            "en": "4 x 15-second leans",
+            "hi": "4 होल्ड x 15 सेकंड",
+            "hinglish": "4 x 15-sec leans"
+          },
+          "unlock": {
+            "en": "Move up only after the goal feels controlled in two separate sessions, with no pain and a safe way out.",
+            "hi": "दो अलग सेशन में लक्ष्य कंट्रोल से और दर्द बिना पूरा होने पर ही आगे बढ़ें। सुरक्षित तरीके से बाहर आना भी ज़रूरी है।",
+            "hinglish": "Do alag sessions mein goal controlled aur pain-free ho, safe exit bhi ho, tabhi aage badho."
+          },
+          "demo": "planche_lean"
+        },
+        {
+          "id": "frog",
+          "title": {
+            "en": "Frog or tuck balance",
+            "hi": "फ्रॉग या टक बैलेंस",
+            "hinglish": "Frog ya tuck balance"
+          },
+          "level": "Building",
+          "focus": {
+            "en": "Develop balance and shoulder push in a compact shape.",
+            "hi": "छोटे आकार में बैलेंस और शोल्डर पुश बनाएं।",
+            "hinglish": "Compact shape mein balance aur shoulder push banao."
+          },
+          "steps": {
+            "en": "Use a clear mat. Lean slowly and lift one foot at a time only if the exit is easy.",
+            "hi": "खाली मैट लें। धीरे झुकें और एग्ज़िट आसान हो तभी एक-एक पैर उठाएँ।",
+            "hinglish": "Clear mat lo. Dheere lean karo; exit easy ho tabhi feet ek-ek lift."
+          },
+          "mistake": {
+            "en": "Forcing the wrists or looking sharply down.",
+            "hi": "कलाई ज़बरदस्ती मोड़ना या तेज़ नीचे देखना।",
+            "hinglish": "Wrists force ya sharply neeche dekhna."
+          },
+          "criteria": {
+            "en": "Hold a compact shape briefly and exit without pain.",
+            "hi": "छोटा आकार थोड़ी देर पकड़ें और दर्द बिना निकलें।",
+            "hinglish": "Compact shape short hold karo aur pain-free exit."
+          },
+          "goal": {
+            "en": "4 x 10-second holds",
+            "hi": "4 होल्ड x 10 सेकंड",
+            "hinglish": "4 x 10-sec holds"
+          },
+          "unlock": {
+            "en": "Move up only after the goal feels controlled in two separate sessions, with no pain and a safe way out.",
+            "hi": "दो अलग सेशन में लक्ष्य कंट्रोल से और दर्द बिना पूरा होने पर ही आगे बढ़ें। सुरक्षित तरीके से बाहर आना भी ज़रूरी है।",
+            "hinglish": "Do alag sessions mein goal controlled aur pain-free ho, safe exit bhi ho, tabhi aage badho."
+          },
+          "demo": "frog_stand"
+        },
+        {
+          "id": "tuck",
+          "title": {
+            "en": "Tuck planche",
+            "hi": "टक प्लैंच",
+            "hinglish": "Tuck planche"
+          },
+          "level": "Building",
+          "focus": {
+            "en": "Increase the lever while keeping elbows and shoulders controlled.",
+            "hi": "कोहनी-कंधे कंट्रोल में रखकर लीवर बढ़ाएँ।",
+            "hinglish": "Elbows/shoulders control mein rakhkar lever badhao."
+          },
+          "steps": {
+            "en": "Use stable hands, lean gradually and float feet only while the shape stays steady.",
+            "hi": "हाथ स्थिर रखें, धीरे झुकें और आकार स्थिर हो तभी पैर उठाएँ।",
+            "hinglish": "Hands stable, gradual lean; shape steady ho tabhi feet float."
+          },
+          "mistake": {
+            "en": "Elbows buckle or hips sink.",
+            "hi": "कोहनी टूटना या कूल्हे गिरना।",
+            "hinglish": "Elbows buckle ya hips sink."
+          },
+          "criteria": {
+            "en": "Repeat brief, stable and pain-free holds; coach checks next stages.",
+            "hi": "छोटे स्थिर दर्द-रहित होल्ड दोहराएँ; आगे कोच जाँचे।",
+            "hinglish": "Short stable pain-free holds repeat karo; next stages coach check kare."
+          },
+          "goal": {
+            "en": "5 x 8-second holds",
+            "hi": "5 होल्ड x 8 सेकंड",
+            "hinglish": "5 x 8-sec holds"
+          },
+          "unlock": {
+            "en": "Move up only after the goal feels controlled in two separate sessions, with no pain and a safe way out.",
+            "hi": "दो अलग सेशन में लक्ष्य कंट्रोल से और दर्द बिना पूरा होने पर ही आगे बढ़ें। सुरक्षित तरीके से बाहर आना भी ज़रूरी है।",
+            "hinglish": "Do alag sessions mein goal controlled aur pain-free ho, safe exit bhi ho, tabhi aage badho."
+          },
+          "demo": "tuck_planche"
+        },
+        {
+          "id": "advanced_shapes",
+          "title": {
+            "en": "Advanced tuck and straddle",
+            "hi": "एडवांस्ड टक और स्ट्रैडल",
+            "hinglish": "Advanced tuck aur straddle"
+          },
+          "level": "Advanced",
+          "focus": {
+            "en": "Lengthen the body lever in small coached steps.",
+            "hi": "कोच की मदद से शरीर का लीवर छोटे स्टेप में बढ़ाएँ।",
+            "hinglish": "Coach ke saath body lever small steps mein badhao."
+          },
+          "steps": {
+            "en": "Change one variable at a time and keep full recovery between difficult attempts.",
+            "hi": "एक बार में एक बदलाव करें और कठिन प्रयासों के बीच पूरी रिकवरी लें।",
+            "hinglish": "Ek baar mein ek change karo; hard attempts ke beech full recovery."
+          },
+          "mistake": {
+            "en": "Changing shape and lean together or attempting maximal holds.",
+            "hi": "आकार और लीन एक साथ बदलना या मैक्सिमम होल्ड करना।",
+            "hinglish": "Shape aur lean saath badalna ya max holds."
+          },
+          "criteria": {
+            "en": "A qualified coach confirms repeatable, symptom-free control.",
+            "hi": "योग्य कोच दोहराने योग्य, लक्षण-रहित कंट्रोल की पुष्टि करे।",
+            "hinglish": "Qualified coach repeatable symptom-free control confirm kare."
+          },
+          "goal": {
+            "en": "Coach-guided 5 sets x 10-second holds",
+            "hi": "कोच के साथ 5–10 सेकंड होल्ड",
+            "hinglish": "Coach ke saath 5 sets x 10-sec holds"
+          },
+          "unlock": {
+            "en": "Only a qualified coach can decide when to progress this high-load or specialist stage. The number shown is a practice target, not permission to attempt the skill.",
+            "hi": "यह अधिक लोड या विशेष कौशल है। आगे का कदम योग्य कोच तय करें। संख्या अभ्यास लक्ष्य है, अकेले प्रयास की अनुमति नहीं।",
+            "hinglish": "High-load/specialist stage mein aage kab badhna hai qualified coach decide kare. Number practice target hai, permission nahi."
+          },
+          "demo": "straddle_planche"
+        },
+        {
+          "id": "full",
+          "title": {
+            "en": "Full planche and push-up branch",
+            "hi": "फुल प्लैंच और पुश-अप शाखा",
+            "hinglish": "Full planche aur push-up branch"
+          },
+          "level": "Elite",
+          "focus": {
+            "en": "Elite strength goal; not needed for general fitness.",
+            "hi": "एलीट ताकत लक्ष्य; सामान्य फिटनेस के लिए ज़रूरी नहीं।",
+            "hinglish": "Elite strength goal; general fitness ke liye zaroori nahi."
+          },
+          "steps": {
+            "en": "Only follow an experienced coach’s individual plan in a clear training area.",
+            "hi": "खाली जगह में अनुभवी कोच की व्यक्तिगत योजना ही मानें।",
+            "hinglish": "Clear area mein experienced coach ka individual plan follow karo."
+          },
+          "mistake": {
+            "en": "Solo maximal attempts or training through joint pain.",
+            "hi": "अकेले मैक्सिमम प्रयास या जोड़ दर्द में ट्रेनिंग।",
+            "hinglish": "Solo max attempt ya joint pain mein training."
+          },
+          "criteria": {
+            "en": "Coach confirms repeatable holds before adding dynamic work.",
+            "hi": "डायनामिक काम से पहले कोच स्थिर होल्ड की पुष्टि करे।",
+            "hinglish": "Dynamic work se pehle coach repeatable hold confirm kare."
+          },
+          "goal": {
+            "en": "Coach-supervised skill practice",
+            "hi": "कोच की देखरेख में अभ्यास",
+            "hinglish": "Coach-supervised practice"
+          },
+          "unlock": {
+            "en": "Only a qualified coach can decide when to progress this high-load or specialist stage. The number shown is a practice target, not permission to attempt the skill.",
+            "hi": "यह अधिक लोड या विशेष कौशल है। आगे का कदम योग्य कोच तय करें। संख्या अभ्यास लक्ष्य है, अकेले प्रयास की अनुमति नहीं।",
+            "hinglish": "High-load/specialist stage mein aage kab badhna hai qualified coach decide kare. Number practice target hai, permission nahi."
+          },
+          "demo": "full_planche"
+        }
+      ],
+      "demoAction": "full_planche"
+    },
+    {
+      "id": "muscle_up",
+      "name": "Bar Muscle-Up",
+      "alternativeNames": [
+        "Bar transition muscle-up"
+      ],
+      "category": "Muscle-Up",
+      "difficulty": "Advanced",
+      "risk": "high",
+      "equipment": [
+        "Rated high bar",
+        "Low bar or band for assisted practice"
+      ],
+      "sourceIds": [
+        "calimove_muscleup_2026",
+        "gmb_rings"
+      ],
+      "content": {
+        "intro": {
+          "en": "Move from a hang to support above a bar with a strong pull and controlled transition. This is not a beginner skill.",
+          "hi": "मज़बूत पुल और कंट्रोल्ड ट्रांज़िशन से हैंग से बार के ऊपर सपोर्ट में आएँ। यह शुरुआती स्किल नहीं है।",
+          "hinglish": "Strong pull aur controlled transition se hang se bar support mein aao. Beginner skill nahi."
+        },
+        "appearance": {
+          "en": "Pull high with the bar close, bring the chest over, then press to stable support.",
+          "hi": "बार पास रखते हुए ऊँचा खींचें, छाती ऊपर लाएँ और स्थिर सपोर्ट में दबाएँ।",
+          "hinglish": "Bar close rakhkar high pull, chest upar, phir stable support press."
+        },
+        "benefits": {
+          "en": [
+            "Combines pulling and pushing skill.",
+            "Practises timing through a bar transition."
+          ],
+          "hi": [
+            "पुलिंग और पुशिंग स्किल जुड़ती हैं।",
+            "बार ट्रांज़िशन का टाइमिंग अभ्यास होता है।"
+          ],
+          "hinglish": [
+            "Pulling aur pushing combine hoti hai.",
+            "Bar transition timing practice hota hai."
+          ]
+        },
+        "primary_muscles": {
+          "en": [
+            "Lats and upper back",
+            "Chest",
+            "Triceps"
+          ],
+          "hi": [
+            "लैट्स और ऊपरी पीठ",
+            "छाती",
+            "ट्राइसेप्स"
+          ],
+          "hinglish": [
+            "Lats/upper back",
+            "Chest",
+            "Triceps"
+          ]
+        },
+        "supporting_muscles": {
+          "en": [
+            "Biceps and forearms",
+            "Core",
+            "Shoulders"
+          ],
+          "hi": [
+            "बाइसेप्स और फोरआर्म",
+            "कोर",
+            "कंधे"
+          ],
+          "hinglish": [
+            "Biceps/forearms",
+            "Core",
+            "Shoulders"
+          ]
+        },
+        "equipment_detail": {
+          "en": "Use a bar rated for dynamic bodyweight work. Low-bar or band practice needs a secure setup.",
+          "hi": "डायनामिक बॉडीवेट के लिए रेटेड बार लें। लो-बार या बैंड सेटअप सुरक्षित हो।",
+          "hinglish": "Dynamic bodyweight ke liye rated bar lo. Low-bar/band setup secure hona chahiye."
+        },
+        "alternatives": {
+          "en": "Train strict pulls and dips separately, or use a low bar with a qualified spotter. Do not improvise with furniture.",
+          "hi": "सख्त पुल और डिप अलग ट्रेन करें या योग्य स्पॉटर के साथ लो बार लें। फर्नीचर से जुगाड़ न करें।",
+          "hinglish": "Strict pulls/dips alag train karo ya coach ke saath low bar. Furniture jugaad mat karo."
+        },
+        "beginner_start": {
+          "en": "Build pull-ups, dips and hanging control first. Practise assisted transitions only after the basics feel comfortable.",
+          "hi": "पहले पुल-अप, डिप और हैंग कंट्रोल बनाएं। बेसिक्स सहज हों तभी सहारे वाला ट्रांज़िशन करें।",
+          "hinglish": "Pehle pull-ups, dips, hang control banao. Basics comfortable hon tab assisted transition."
+        },
+        "prerequisites": {
+          "en": "Cali Move suggests 8–10 strict pull-ups, 8–10 dips and a 20–30 second false-grip hold. These are that source’s suggestions, not universal pass marks.",
+          "hi": "Cali Move 8–10 सख्त पुल-अप, 8–10 डिप और 20–30 सेकंड फॉल्स-ग्रिप होल्ड सुझाता है। ये उसी स्रोत के सुझाव हैं, सार्वभौमिक नियम नहीं।",
+          "hinglish": "Cali Move 8–10 strict pull-ups, 8–10 dips, 20–30 sec false-grip hold suggest karta hai. Yeh universal pass marks nahi."
+        },
+        "mobility": {
+          "en": "Shoulders should move overhead and behind comfortably. Build wrist extension gradually if using false grip.",
+          "hi": "कंधे आराम से ऊपर और पीछे चलें। फॉल्स ग्रिप में कलाई धीरे तैयार करें।",
+          "hinglish": "Shoulders comfortably overhead/behind move hon. False grip ke liye wrists gradually prepare karo."
+        },
+        "control": {
+          "en": "Keep the bar close and use a low setup so you can stop safely if the transition is lost.",
+          "hi": "बार पास रखें और ट्रांज़िशन बिगड़े तो सुरक्षित रुकने के लिए लो सेटअप लें।",
+          "hinglish": "Bar close rakho aur transition lose ho to safe stop ke liye low setup use karo."
+        },
+        "readiness": {
+          "en": "Check strict pull and dip control, comfortable grip, secure equipment and pain-free shoulders. Rep counts alone do not prove readiness.",
+          "hi": "सख्त पुल-डिप कंट्रोल, सहज ग्रिप, सुरक्षित उपकरण और दर्द-रहित कंधे जाँचें। सिर्फ रेप संख्या तैयारी साबित नहीं करती।",
+          "hinglish": "Strict pull/dip control, comfortable grip, secure gear, pain-free shoulders check karo. Sirf reps enough nahi."
+        },
+        "steps": {
+          "en": [
+            "Warm shoulders and wrists; check the bar.",
+            "Build a controlled high pull with the bar close.",
+            "Practise the turnover on a low bar or with a coach.",
+            "Move one elbow at a time over the bar without forcing the shoulder.",
+            "Finish in support and lower safely."
+          ],
+          "hi": [
+            "कंधे-कलाई वार्म करें और बार जाँचें।",
+            "बार पास रखकर कंट्रोल्ड हाई पुल करें।",
+            "लो बार या कोच के साथ टर्नओवर करें।",
+            "कंधे ज़बरदस्ती किए बिना एक-एक कोहनी ऊपर लाएँ।",
+            "सपोर्ट में आकर सुरक्षित नीचे उतरें।"
+          ],
+          "hinglish": [
+            "Shoulders/wrists warm karo; bar check.",
+            "Bar close rakhkar controlled high pull.",
+            "Low bar ya coach ke saath turnover.",
+            "Shoulder force kiye bina elbows ek-ek karke upar.",
+            "Support finish karke safely lower."
+          ]
+        },
+        "supporting_exercises": {
+          "en": [
+            "Strict pull-ups",
+            "Straight-bar dips",
+            "High pulls",
+            "False-grip hangs"
+          ],
+          "hi": [
+            "सख्त पुल-अप",
+            "स्ट्रेट-बार डिप",
+            "हाई पुल",
+            "फॉल्स-ग्रिप हैंग"
+          ],
+          "hinglish": [
+            "Strict pull-ups",
+            "Straight-bar dips",
+            "High pulls",
+            "False-grip hangs"
+          ]
+        },
+        "practice": {
+          "en": "Keep attempts low: 3–5 sets of 1–3 easy assisted transitions. Build strength separately and stop before technique rushes.",
+          "hi": "प्रयास कम रखें: 1–3 आसान सहारा ट्रांज़िशन के 3–5 सेट। ताकत अलग बनाएं और तकनीक बिगड़ने से पहले रुकें।",
+          "hinglish": "Attempts low rakho: 1–3 easy assisted transitions ke 3–5 sets. Strength alag build karo; technique rush se pehle stop."
+        },
+        "mistakes": {
+          "en": [
+            "Trying transitions before pull and dip foundations.",
+            "Letting the bar drift away.",
+            "Throwing one shoulder over the bar."
+          ],
+          "hi": [
+            "पुल-डिप आधार से पहले ट्रांज़िशन करना।",
+            "बार को दूर जाने देना।",
+            "एक कंधे को झटके से ऊपर फेंकना।"
+          ],
+          "hinglish": [
+            "Pull/dip base se pehle transition.",
+            "Bar ko door jaane dena.",
+            "Ek shoulder ko jhatke se upar throw."
+          ]
+        },
+        "corrections": {
+          "en": "Return to strict strength and assisted low-bar work. Keep the bar close and get a coach to check the transition.",
+          "hi": "सख्त ताकत और सहारे वाले लो-बार पर लौटें। बार पास रखें और कोच से ट्रांज़िशन जाँचें।",
+          "hinglish": "Strict strength aur assisted low-bar par aao. Bar close, coach se transition check."
+        },
+        "advancement": {
+          "en": "Repeat controlled pulls, dips and assisted transitions with no symptoms. Get coach clearance before unassisted attempts.",
+          "hi": "लक्षण बिना कंट्रोल्ड पुल, डिप और सहारा ट्रांज़िशन दोहराएँ। बिना सहारे प्रयास से पहले कोच लें।",
+          "hinglish": "No symptoms ke saath controlled pulls/dips/transitions repeat karo. Unassisted se pehle coach clearance."
+        },
+        "easier": {
+          "en": "Feet-assisted low-bar transition, band assistance, or separate strict pull and dip work.",
+          "hi": "पैर-सहारा लो-बार ट्रांज़िशन, बैंड या अलग सख्त पुल-डिप।",
+          "hinglish": "Feet-assisted low-bar transition, band, ya strict pulls/dips alag."
+        },
+        "harder": {
+          "en": "Strict, ring and slow muscle-ups are distinct advanced skills. Learn each pathway separately.",
+          "hi": "सख्त, रिंग और स्लो मसल-अप अलग एडवांस्ड स्किल हैं। हर रास्ता अलग सीखें।",
+          "hinglish": "Strict, ring, slow muscle-ups alag advanced skills hain. Separate pathway seekho."
+        },
+        "safety": {
+          "en": "Advanced dynamic skill. Use a rated bar, clear landing space and coach-led early transition practice. Do not attempt around others.",
+          "hi": "एडवांस्ड डायनामिक स्किल। रेटेड बार, खाली लैंडिंग जगह और शुरुआती अभ्यास में कोच लें। दूसरों के पास न करें।",
+          "hinglish": "Advanced dynamic skill. Rated bar, clear landing aur early transitions coach ke saath. Doosron ke paas mat karo."
+        }
+      },
+      "stages": [
+        {
+          "id": "base",
+          "title": {
+            "en": "Pull and dip foundations",
+            "hi": "पुल और डिप आधार",
+            "hinglish": "Pull/dip foundations"
+          },
+          "level": "Foundation",
+          "focus": {
+            "en": "Build the two halves before the transition.",
+            "hi": "ट्रांज़िशन से पहले दोनों हिस्से बनाएं।",
+            "hinglish": "Transition se pehle dono parts banao."
+          },
+          "steps": {
+            "en": "Train controlled strict pulls and dips in a comfortable range.",
+            "hi": "आरामदायक रेंज में कंट्रोल्ड सख्त पुल और डिप करें।",
+            "hinglish": "Comfortable range mein controlled strict pulls/dips."
+          },
+          "mistake": {
+            "en": "Chasing rep targets with poor form.",
+            "hi": "खराब फॉर्म में रेप लक्ष्य पूरा करना।",
+            "hinglish": "Poor form mein rep targets chase."
+          },
+          "criteria": {
+            "en": "Repeat clean reps over multiple sessions; benchmarks are not guarantees.",
+            "hi": "कई सेशन साफ़ रेप करें; संख्या गारंटी नहीं।",
+            "hinglish": "Kai sessions clean reps; numbers guarantee nahi."
+          },
+          "goal": {
+            "en": "3 x 5 pull-ups and 3 x 5 dips",
+            "hi": "5 पुल-अप के 3 सेट और 5 डिप के 3 सेट",
+            "hinglish": "3 sets x 5 pull-ups aur 3 sets x 5 dips"
+          },
+          "unlock": {
+            "en": "Move up only after the goal feels controlled in two separate sessions, with no pain and a safe way out.",
+            "hi": "दो अलग सेशन में लक्ष्य कंट्रोल से और दर्द बिना पूरा होने पर ही आगे बढ़ें। सुरक्षित तरीके से बाहर आना भी ज़रूरी है।",
+            "hinglish": "Do alag sessions mein goal controlled aur pain-free ho, safe exit bhi ho, tabhi aage badho."
+          },
+          "demo": "active_hang"
+        },
+        {
+          "id": "high_pull",
+          "title": {
+            "en": "High pull and grip preparation",
+            "hi": "हाई पुल और ग्रिप तैयारी",
+            "hinglish": "High pull aur grip prep"
+          },
+          "level": "Building",
+          "focus": {
+            "en": "Bring the chest closer while keeping control.",
+            "hi": "कंट्रोल रखते हुए छाती पास लाएँ।",
+            "hinglish": "Control ke saath chest paas lao."
+          },
+          "steps": {
+            "en": "Pull high, keep the bar close and use only a comfortable grip.",
+            "hi": "ऊँचा खींचें, बार पास और सहज ग्रिप रखें।",
+            "hinglish": "High pull, bar close, comfortable grip."
+          },
+          "mistake": {
+            "en": "Forcing wrist roll or uncontrolled kipping.",
+            "hi": "कलाई ज़बरदस्ती मोड़ना या अनियंत्रित किपिंग।",
+            "hinglish": "Wrist roll force ya uncontrolled kipping."
+          },
+          "criteria": {
+            "en": "Crisp pulls and comfortable grip with full rest.",
+            "hi": "पूरे आराम के साथ साफ़ पुल और सहज ग्रिप।",
+            "hinglish": "Full rest ke saath crisp pulls, comfortable grip."
+          },
+          "goal": {
+            "en": "5 x 3 smooth high pulls",
+            "hi": "3 स्मूद हाई पुल के 5 सेट",
+            "hinglish": "5 sets x 3 smooth high pulls"
+          },
+          "unlock": {
+            "en": "Move up only after the goal feels controlled in two separate sessions, with no pain and a safe way out.",
+            "hi": "दो अलग सेशन में लक्ष्य कंट्रोल से और दर्द बिना पूरा होने पर ही आगे बढ़ें। सुरक्षित तरीके से बाहर आना भी ज़रूरी है।",
+            "hinglish": "Do alag sessions mein goal controlled aur pain-free ho, safe exit bhi ho, tabhi aage badho."
+          },
+          "demo": "high_pull"
+        },
+        {
+          "id": "transition",
+          "title": {
+            "en": "Assisted low-bar transition",
+            "hi": "सहारा लो-बार ट्रांज़िशन",
+            "hinglish": "Assisted low-bar transition"
+          },
+          "level": "Building",
+          "focus": {
+            "en": "Learn the turnover with light foot help or a coach.",
+            "hi": "हल्की पैर मदद या कोच के साथ टर्नओवर सीखें।",
+            "hinglish": "Light foot assist ya coach se turnover seekho."
+          },
+          "steps": {
+            "en": "Keep the bar close and move one elbow at a time above it. Stop if shoulder comfort changes.",
+            "hi": "बार पास रखकर एक-एक कोहनी ऊपर लाएँ। कंधे में परेशानी हो तो रोकें।",
+            "hinglish": "Bar close, elbows ek-ek karke upar. Shoulder discomfort ho to stop."
+          },
+          "mistake": {
+            "en": "Falling into the dip or forcing both elbows at once.",
+            "hi": "डिप में गिरना या दोनों कोहनी एक साथ ज़बरदस्ती करना।",
+            "hinglish": "Dip mein fall ya dono elbows ek saath force."
+          },
+          "criteria": {
+            "en": "Repeat easy, symmetrical, pain-free assisted transitions.",
+            "hi": "आसान, समान और दर्द-रहित सहारा ट्रांज़िशन दोहराएँ।",
+            "hinglish": "Easy, even, pain-free assisted transitions repeat."
+          },
+          "goal": {
+            "en": "3 x 3 assisted transitions",
+            "hi": "3 सहायता ट्रांज़िशन के 3 सेट",
+            "hinglish": "3 sets x 3 assisted transitions"
+          },
+          "unlock": {
+            "en": "Move up only after the goal feels controlled in two separate sessions, with no pain and a safe way out.",
+            "hi": "दो अलग सेशन में लक्ष्य कंट्रोल से और दर्द बिना पूरा होने पर ही आगे बढ़ें। सुरक्षित तरीके से बाहर आना भी ज़रूरी है।",
+            "hinglish": "Do alag sessions mein goal controlled aur pain-free ho, safe exit bhi ho, tabhi aage badho."
+          },
+          "demo": "muscleup_transition"
+        },
+        {
+          "id": "bar_muscleup",
+          "title": {
+            "en": "Bar muscle-up",
+            "hi": "बार मसल-अप",
+            "hinglish": "Bar muscle-up"
+          },
+          "level": "Skill",
+          "focus": {
+            "en": "Join a high pull and turnover into stable support.",
+            "hi": "हाई पुल और टर्नओवर को स्थिर सपोर्ट में जोड़ें।",
+            "hinglish": "High pull aur turnover ko stable support mein jodo."
+          },
+          "steps": {
+            "en": "Attempt only with coach clearance, clear space and a safe way down.",
+            "hi": "कोच की मंज़ूरी, खाली जगह और सुरक्षित उतरने के तरीके के साथ ही करें।",
+            "hinglish": "Coach clearance, clear space aur safe exit ke saath hi attempt karo."
+          },
+          "mistake": {
+            "en": "Maximal, repeated attempts when technique is failing.",
+            "hi": "तकनीक बिगड़ने पर भी बार-बार मैक्सिमम प्रयास।",
+            "hinglish": "Technique fail ho tab bhi repeated max attempts."
+          },
+          "criteria": {
+            "en": "Coach confirms repeated control and safe exits before increasing difficulty.",
+            "hi": "कठिनाई बढ़ाने से पहले कोच कंट्रोल और सुरक्षित एग्ज़िट जाँचे।",
+            "hinglish": "Difficulty badhane se pehle coach control/safe exit confirm kare."
+          },
+          "goal": {
+            "en": "Coach-led single repetitions",
+            "hi": "कोच के साथ अलग-अलग रेप",
+            "hinglish": "Coach ke saath single reps"
+          },
+          "unlock": {
+            "en": "Only a qualified coach can decide when to progress this high-load or specialist stage. The number shown is a practice target, not permission to attempt the skill.",
+            "hi": "यह अधिक लोड या विशेष कौशल है। आगे का कदम योग्य कोच तय करें। संख्या अभ्यास लक्ष्य है, अकेले प्रयास की अनुमति नहीं।",
+            "hinglish": "High-load/specialist stage mein aage kab badhna hai qualified coach decide kare. Number practice target hai, permission nahi."
+          },
+          "demo": "muscle_up"
+        }
+      ],
+      "demoAction": "muscle_up"
+    },
+    {
+      "id": "elbow_lever",
+      "name": "Elbow Lever",
+      "alternativeNames": [
+        "Two-arm elbow lever"
+      ],
+      "category": "Lever & Balance",
+      "difficulty": "Intermediate",
+      "risk": "standard",
+      "equipment": [
+        "Flat non-slip floor",
+        "Optional towel"
+      ],
+      "sourceIds": [
+        "elbow_progressions",
+        "og_charts"
+      ],
+      "content": {
+        "intro": {
+          "en": "A floor balance where the elbows support the torso while the hands help steer. Start with a wide-leg shape.",
+          "hi": "फ्लोर बैलेंस जिसमें कोहनी धड़ को सहारा और हाथ दिशा देते हैं। चौड़े पैरों से शुरू करें।",
+          "hinglish": "Floor balance jahan elbows torso support aur hands steer karte hain. Wide-leg se start karo."
+        },
+        "appearance": {
+          "en": "Hands sit close to the hips, elbows contact the trunk and the body leans until the feet float.",
+          "hi": "हाथ कूल्हों के पास, कोहनी धड़ से लगती है और पैर उठने तक शरीर आगे झुकता है।",
+          "hinglish": "Hands hips ke paas, elbows torso se, feet float hone tak lean."
+        },
+        "benefits": {
+          "en": [
+            "Practises balance and body tension.",
+            "Builds a floor-balance skill."
+          ],
+          "hi": [
+            "बैलेंस और बॉडी टेंशन का अभ्यास।",
+            "फ्लोर बैलेंस स्किल बनती है।"
+          ],
+          "hinglish": [
+            "Balance aur body tension practice.",
+            "Floor balance skill banti hai."
+          ]
+        },
+        "primary_muscles": {
+          "en": [
+            "Shoulders",
+            "Chest",
+            "Core"
+          ],
+          "hi": [
+            "कंधे",
+            "छाती",
+            "कोर"
+          ],
+          "hinglish": [
+            "Shoulders",
+            "Chest",
+            "Core"
+          ]
+        },
+        "supporting_muscles": {
+          "en": [
+            "Wrists and fingers",
+            "Upper back",
+            "Hips"
+          ],
+          "hi": [
+            "कलाई और उँगलियाँ",
+            "ऊपरी पीठ",
+            "कूल्हे"
+          ],
+          "hinglish": [
+            "Wrists/fingers",
+            "Upper back",
+            "Hips"
+          ]
+        },
+        "equipment_detail": {
+          "en": "Use a flat, non-slip surface. A towel can cushion the arms only if it cannot slide.",
+          "hi": "समतल, न फिसलने वाली सतह लें। तौलिया तभी रखें जब वह न फिसले।",
+          "hinglish": "Flat non-slip floor. Towel tabhi use karo jab slide na kare."
+        },
+        "alternatives": {
+          "en": "Practise a feet-down forward lean. Keep away from sharp edges.",
+          "hi": "दोनों पैर नीचे रखकर आगे झुकने का अभ्यास करें। नुकीले किनारे दूर रखें।",
+          "hinglish": "Feet-down forward lean practice karo. Sharp edges se door."
+        },
+        "beginner_start": {
+          "en": "Start with wrist comfort, plank support and small weight shifts. Learn a foot-down exit before lifting both feet.",
+          "hi": "कलाई आराम, प्लैंक सपोर्ट और छोटे वजन शिफ्ट से शुरू करें। दोनों पैर उठाने से पहले फुट-डाउन एग्ज़िट सीखें।",
+          "hinglish": "Wrist comfort, plank support, small shifts se start. Dono feet lift se pehle foot-down exit seekho."
+        },
+        "prerequisites": {
+          "en": "Comfortable palm support and controlled leaning. Hand and elbow placement must feel stable; no rep target is needed.",
+          "hi": "आरामदायक हथेली सपोर्ट और कंट्रोल्ड लीन चाहिए। हाथ-कोहनी स्थिर लगें; रेप लक्ष्य नहीं।",
+          "hinglish": "Comfortable palm support aur controlled lean. Hands/elbows stable; reps target nahi."
+        },
+        "mobility": {
+          "en": "Use comfortable wrist extension. Place elbows on a soft part of the trunk, not a sharp bony edge.",
+          "hi": "आरामदायक कलाई एक्सटेंशन रखें। कोहनी धड़ के नरम हिस्से पर, नुकीली हड्डी पर नहीं।",
+          "hinglish": "Comfortable wrist extension. Elbows torso ke soft part par, bone edge par nahi."
+        },
+        "control": {
+          "en": "Shift slowly with a neutral head. Keep one foot ready to touch down until balance is reliable.",
+          "hi": "सिर सीधा रखकर धीरे शिफ्ट करें। बैलेंस स्थिर होने तक एक पैर नीचे रखने को तैयार रखें।",
+          "hinglish": "Head neutral rakhkar slow shift. Balance stable hone tak ek foot down ke liye ready."
+        },
+        "readiness": {
+          "en": "Support yourself on the palms without wrist pain and lower the feet safely. Reset if elbows slide or pressure is sharp.",
+          "hi": "कलाई दर्द बिना हथेलियों पर सहारा लें और पैर सुरक्षित नीचे रखें। कोहनी फिसले या तेज़ दबाव हो तो रीसेट करें।",
+          "hinglish": "Wrist pain bina palm support aur safe foot-lower. Elbows slide/sharp pressure ho to reset."
+        },
+        "steps": {
+          "en": [
+            "Place hands close with fingers turned out comfortably.",
+            "Set elbows gently against the trunk.",
+            "Lean until one foot feels light; keep a foot-down exit ready.",
+            "Lift to a wide-leg hold only if steady, then lower one foot at a time."
+          ],
+          "hi": [
+            "हाथ पास और उँगलियाँ आराम से बाहर रखें।",
+            "कोहनी धीरे धड़ पर टिकाएँ।",
+            "एक पैर हल्का लगे तब तक झुकें; पैर नीचे रखने का तरीका तैयार रखें।",
+            "स्थिर हों तभी चौड़ा होल्ड करें, फिर एक-एक पैर नीचे रखें।"
+          ],
+          "hinglish": [
+            "Hands paas, fingers comfortable bahar.",
+            "Elbows gently torso par set karo.",
+            "Ek foot halka lage tab tak lean; foot-down exit ready.",
+            "Steady ho tab wide hold, phir feet ek-ek lower."
+          ]
+        },
+        "supporting_exercises": {
+          "en": [
+            "Wrist rocks",
+            "Plank holds",
+            "Supported frog balance",
+            "Scapular push-ups"
+          ],
+          "hi": [
+            "रिस्ट रॉक",
+            "प्लैंक होल्ड",
+            "सहारा फ्रॉग बैलेंस",
+            "स्कैपुलर पुश-अप"
+          ],
+          "hinglish": [
+            "Wrist rocks",
+            "Plank holds",
+            "Supported frog balance",
+            "Scapular push-ups"
+          ]
+        },
+        "practice": {
+          "en": "Try 3–5 easy sets of short 5–10 second holds or weight shifts. Stop before elbow pressure becomes uncomfortable.",
+          "hi": "छोटे 5–10 सेकंड होल्ड या वजन शिफ्ट के 3–5 आसान सेट करें। कोहनी दबाव असहज हो उससे पहले रुकें।",
+          "hinglish": "Short 5–10 sec holds/shifts ke 3–5 easy sets. Elbow pressure uncomfortable ho usse pehle stop."
+        },
+        "mistakes": {
+          "en": [
+            "Pressing on a painful spot.",
+            "Lifting both feet before balance is ready.",
+            "Twisting suddenly."
+          ],
+          "hi": [
+            "दर्द वाली जगह दबाना।",
+            "तैयारी से पहले दोनों पैर उठाना।",
+            "अचानक मुड़ना।"
+          ],
+          "hinglish": [
+            "Painful spot par press.",
+            "Ready hone se pehle dono feet lift.",
+            "Sudden twist."
+          ]
+        },
+        "corrections": {
+          "en": "Reposition or return to a supported lean. Keep one foot down, shift less and rehearse the exit.",
+          "hi": "जगह बदलें या सहारे वाले लीन पर लौटें। एक पैर नीचे रखें, कम शिफ्ट करें और एग्ज़िट दोहराएँ।",
+          "hinglish": "Reposition ya supported lean. Ek foot down, kam shift, exit rehearse."
+        },
+        "advancement": {
+          "en": "Use wide-leg, then one-leg and straight-leg shapes only after stable, comfortable holds. Progression orders vary by coach.",
+          "hi": "स्थिर आरामदायक होल्ड के बाद चौड़े, एक-पैर और सीधे-पैर रूप करें। कोच के अनुसार क्रम बदल सकता है।",
+          "hinglish": "Stable comfortable holds ke baad wide-leg, one-leg, straight-leg. Coach ke hisaab se order badal sakta hai."
+        },
+        "easier": {
+          "en": "Feet-down lean or a wide balance with one foot lightly touching the floor.",
+          "hi": "पैर नीचे लीन या एक पैर हल्का फर्श पर रखकर चौड़ा बैलेंस।",
+          "hinglish": "Feet-down lean ya wide balance with one foot lightly on floor."
+        },
+        "harder": {
+          "en": "Straight-leg and one-arm elbow lever are harder separate goals. One-arm work is not covered here.",
+          "hi": "सीधे पैर और वन-आर्म एल्बो लीवर अलग कठिन लक्ष्य हैं। वन-आर्म यहाँ शामिल नहीं।",
+          "hinglish": "Straight-leg aur one-arm elbow lever alag hard goals hain. One-arm yahan covered nahi."
+        },
+        "safety": {
+          "en": "Use a clear, non-slip floor. Avoid sharp elbow pressure on bones or joints. Tutorials use different step orders; choose a comfortable branch.",
+          "hi": "खाली, न फिसलने वाला फर्श लें। हड्डी या जोड़ पर तेज़ कोहनी दबाव न दें। ट्यूटोरियल के क्रम अलग हो सकते हैं।",
+          "hinglish": "Clear non-slip floor. Bone/joint par sharp elbow pressure nahi. Tutorials ke order alag ho sakte hain."
+        }
+      },
+      "stages": [
+        {
+          "id": "setup",
+          "title": {
+            "en": "Wrist and hand setup",
+            "hi": "कलाई और हाथ सेटअप",
+            "hinglish": "Wrist/hand setup"
+          },
+          "level": "Foundation",
+          "focus": {
+            "en": "Find a comfortable hand position before lifting.",
+            "hi": "उठने से पहले आरामदायक हाथ की जगह खोजें।",
+            "hinglish": "Lift se pehle comfortable hand position."
+          },
+          "steps": {
+            "en": "Set hands close and explore a gentle lean with both feet down.",
+            "hi": "हाथ पास रखें और दोनों पैर नीचे रखकर हल्का झुकें।",
+            "hinglish": "Hands paas, dono feet down, gentle lean."
+          },
+          "mistake": {
+            "en": "Sharp pressure on the wrist or elbow.",
+            "hi": "कलाई या कोहनी पर तेज़ दबाव।",
+            "hinglish": "Wrist/elbow par sharp pressure."
+          },
+          "criteria": {
+            "en": "Comfortable setup and controlled foot-down exit.",
+            "hi": "आरामदायक सेटअप और कंट्रोल्ड एग्ज़िट।",
+            "hinglish": "Comfortable setup aur controlled exit."
+          },
+          "goal": {
+            "en": "3 x 10-second comfortable leans",
+            "hi": "3 आरामदायक लीन x 10 सेकंड",
+            "hinglish": "3 sets x 10-sec comfortable leans"
+          },
+          "unlock": {
+            "en": "Move up only after the goal feels controlled in two separate sessions, with no pain and a safe way out.",
+            "hi": "दो अलग सेशन में लक्ष्य कंट्रोल से और दर्द बिना पूरा होने पर ही आगे बढ़ें। सुरक्षित तरीके से बाहर आना भी ज़रूरी है।",
+            "hinglish": "Do alag sessions mein goal controlled aur pain-free ho, safe exit bhi ho, tabhi aage badho."
+          },
+          "demo": "wrist_setup"
+        },
+        {
+          "id": "straddle",
+          "title": {
+            "en": "Straddle elbow lever",
+            "hi": "स्ट्रैडल एल्बो लीवर",
+            "hinglish": "Straddle elbow lever"
+          },
+          "level": "Building",
+          "focus": {
+            "en": "Use a wide shape to learn the balance.",
+            "hi": "बैलेंस सीखने के लिए चौड़ा आकार लें।",
+            "hinglish": "Balance seekhne ke liye wide shape."
+          },
+          "steps": {
+            "en": "Set elbows gently, lean forward and lift feet only as balance allows.",
+            "hi": "कोहनी धीरे रखें, आगे झुकें और बैलेंस हो तभी पैर उठाएँ।",
+            "hinglish": "Elbows gently set, lean, balance allow kare tabhi feet lift."
+          },
+          "mistake": {
+            "en": "Closing the legs or twisting the hips too early.",
+            "hi": "पैर जल्दी जोड़ना या कूल्हे घुमाना।",
+            "hinglish": "Legs jaldi close ya hips twist."
+          },
+          "criteria": {
+            "en": "Brief, steady hold and a safe exit.",
+            "hi": "छोटा स्थिर होल्ड और सुरक्षित एग्ज़िट।",
+            "hinglish": "Short steady hold aur safe exit."
+          },
+          "goal": {
+            "en": "4 sets x 8-10-second balanced holds",
+            "hi": "4 संतुलित होल्ड x 8–10 सेकंड",
+            "hinglish": "4 sets x 8-10-second balanced holds"
+          },
+          "unlock": {
+            "en": "Move up only after the goal feels controlled in two separate sessions, with no pain and a safe way out.",
+            "hi": "दो अलग सेशन में लक्ष्य कंट्रोल से और दर्द बिना पूरा होने पर ही आगे बढ़ें। सुरक्षित तरीके से बाहर आना भी ज़रूरी है।",
+            "hinglish": "Do alag sessions mein goal controlled aur pain-free ho, safe exit bhi ho, tabhi aage badho."
+          },
+          "demo": "elbow_straddle"
+        },
+        {
+          "id": "one_leg",
+          "title": {
+            "en": "One-leg variation",
+            "hi": "एक-पैर वैरिएशन",
+            "hinglish": "One-leg variation"
+          },
+          "level": "Building",
+          "focus": {
+            "en": "Lengthen one leg while keeping the trunk square.",
+            "hi": "धड़ सीधा रखकर एक पैर लंबा करें।",
+            "hinglish": "Torso square rakhkar ek leg lengthen karo."
+          },
+          "steps": {
+            "en": "Lift one leg at a time, alternate sides and lower with control.",
+            "hi": "एक-एक पैर उठाएँ, साइड बदलें और कंट्रोल से नीचे आएँ।",
+            "hinglish": "Ek-ek leg lift, side alternate, control se lower."
+          },
+          "mistake": {
+            "en": "Pelvis rotates or one side is skipped.",
+            "hi": "पेल्विस घूमना या एक साइड छोड़ना।",
+            "hinglish": "Pelvis rotate ya ek side skip."
+          },
+          "criteria": {
+            "en": "Both sides feel controlled and pain-free.",
+            "hi": "दोनों तरफ कंट्रोल और दर्द-रहित लगे।",
+            "hinglish": "Dono sides controlled aur pain-free."
+          },
+          "goal": {
+            "en": "3 x 8-second holds per side",
+            "hi": "हर तरफ 8 सेकंड के 3 होल्ड",
+            "hinglish": "3 sets x 8-sec holds per side"
+          },
+          "unlock": {
+            "en": "Move up only after the goal feels controlled in two separate sessions, with no pain and a safe way out.",
+            "hi": "दो अलग सेशन में लक्ष्य कंट्रोल से और दर्द बिना पूरा होने पर ही आगे बढ़ें। सुरक्षित तरीके से बाहर आना भी ज़रूरी है।",
+            "hinglish": "Do alag sessions mein goal controlled aur pain-free ho, safe exit bhi ho, tabhi aage badho."
+          },
+          "demo": "elbow_one_leg"
+        },
+        {
+          "id": "straight_leg",
+          "title": {
+            "en": "Straight-leg elbow lever",
+            "hi": "सीधे-पैर एल्बो लीवर",
+            "hinglish": "Straight-leg elbow lever"
+          },
+          "level": "Skill",
+          "focus": {
+            "en": "Join the legs only after earlier shapes are steady.",
+            "hi": "पहले रूप स्थिर हों तभी पैर जोड़ें।",
+            "hinglish": "Earlier shapes steady hon tab legs join."
+          },
+          "steps": {
+            "en": "Lean smoothly, tighten the body and use small finger corrections. Lower safely.",
+            "hi": "धीरे झुकें, शरीर कसें और उँगलियों से छोटे सुधार करें। सुरक्षित नीचे आएँ।",
+            "hinglish": "Smooth lean, body tight, fingers se small correction. Safe lower."
+          },
+          "mistake": {
+            "en": "Kicking into position or letting hips sag.",
+            "hi": "किक मारकर जाना या कूल्हे गिराना।",
+            "hinglish": "Kick se jaana ya hips sag."
+          },
+          "criteria": {
+            "en": "Repeat level holds with stable contact and safe exits.",
+            "hi": "स्थिर संपर्क और सुरक्षित एग्ज़िट के साथ समतल होल्ड दोहराएँ।",
+            "hinglish": "Stable contact aur safe exit ke saath level holds repeat."
+          },
+          "goal": {
+            "en": "4 sets x 8-10-second holds",
+            "hi": "4 होल्ड x 8–10 सेकंड",
+            "hinglish": "4 sets x 8-10-second holds"
+          },
+          "unlock": {
+            "en": "Move up only after the goal feels controlled in two separate sessions, with no pain and a safe way out.",
+            "hi": "दो अलग सेशन में लक्ष्य कंट्रोल से और दर्द बिना पूरा होने पर ही आगे बढ़ें। सुरक्षित तरीके से बाहर आना भी ज़रूरी है।",
+            "hinglish": "Do alag sessions mein goal controlled aur pain-free ho, safe exit bhi ho, tabhi aage badho."
+          },
+          "demo": "elbow_lever"
+        }
+      ],
+      "demoAction": "elbow_lever"
+    },
+    {
+      "id": "handstand",
+      "name": "Freestanding Handstand",
+      "alternativeNames": [
+        "Hand balance",
+        "Two-arm handstand"
+      ],
+      "category": "Handstand",
+      "difficulty": "Intermediate",
+      "risk": "high",
+      "equipment": [
+        "Clear floor",
+        "Wall",
+        "Coach recommended"
+      ],
+      "sourceIds": [
+        "calimove_handstand_2026",
+        "gmb_handstand"
+      ],
+      "content": {
+        "intro": {
+          "en": "Balance upside down on your hands. Learn wall control and a safe exit before practising away from a wall.",
+          "hi": "हाथों पर उल्टा संतुलन करें। दीवार से दूर अभ्यास से पहले वॉल कंट्रोल और सुरक्षित एग्ज़िट सीखें।",
+          "hinglish": "Hands par upside-down balance. Wall se door practice se pehle wall control aur safe exit seekho."
+        },
+        "appearance": {
+          "en": "Press the floor away, stack the body over the hands and use small finger corrections.",
+          "hi": "फर्श को धकेलें, शरीर हाथों के ऊपर सीध में रखें और उँगलियों से छोटे सुधार करें।",
+          "hinglish": "Floor push karo, body hands ke upar stack, fingers se small correction."
+        },
+        "benefits": {
+          "en": [
+            "Builds overhead support and balance.",
+            "Practises controlled inversion."
+          ],
+          "hi": [
+            "ओवरहेड सपोर्ट और बैलेंस बनता है।",
+            "कंट्रोल्ड उल्टी स्थिति का अभ्यास।"
+          ],
+          "hinglish": [
+            "Overhead support aur balance banta hai.",
+            "Controlled inversion practice hoti hai."
+          ]
+        },
+        "primary_muscles": {
+          "en": [
+            "Shoulders",
+            "Triceps",
+            "Wrist and finger muscles"
+          ],
+          "hi": [
+            "कंधे",
+            "ट्राइसेप्स",
+            "कलाई और उँगलियाँ"
+          ],
+          "hinglish": [
+            "Shoulders",
+            "Triceps",
+            "Wrist/finger muscles"
+          ]
+        },
+        "supporting_muscles": {
+          "en": [
+            "Core",
+            "Upper back",
+            "Glutes and legs"
+          ],
+          "hi": [
+            "कोर",
+            "ऊपरी पीठ",
+            "ग्लूट्स और पैर"
+          ],
+          "hinglish": [
+            "Core",
+            "Upper back",
+            "Glutes/legs"
+          ]
+        },
+        "equipment_detail": {
+          "en": "Use a clear floor and stable wall. A trained spotter can help while learning exits.",
+          "hi": "खाली फर्श और स्थिर दीवार लें। एग्ज़िट सीखते समय प्रशिक्षित स्पॉटर मदद कर सकता है।",
+          "hinglish": "Clear floor aur stable wall. Exit seekhte waqt trained spotter help kare."
+        },
+        "alternatives": {
+          "en": "Try a wall plank, pike position with feet on a stable low step, or a seated shoulder drill.",
+          "hi": "वॉल प्लैंक, स्थिर नीची सतह पर पैरों वाला पाइक या बैठकर शोल्डर ड्रिल करें।",
+          "hinglish": "Wall plank, stable step par feet pike, ya seated shoulder drill."
+        },
+        "beginner_start": {
+          "en": "Learn wrist prep, a wall-supported hold you can enter and leave, and a safe exit. Do not kick up unsupervised if you cannot exit.",
+          "hi": "कलाई तैयारी, सुरक्षित वॉल होल्ड और एग्ज़िट सीखें। एग्ज़िट न आए तो बिना निगरानी किक-अप न करें।",
+          "hinglish": "Wrist prep, safe wall hold aur exit seekho. Exit nahi aata to unsupervised kick-up mat karo."
+        },
+        "prerequisites": {
+          "en": "Comfortable overhead support and a controlled wall position. A wall-hold duration alone does not prove free balance readiness.",
+          "hi": "आरामदायक ओवरहेड सपोर्ट और कंट्रोल्ड वॉल पोज़िशन चाहिए। सिर्फ वॉल-होल्ड समय फ्री बैलेंस नहीं बताता।",
+          "hinglish": "Comfortable overhead support aur controlled wall position. Sirf wall-hold time free balance prove nahi karta."
+        },
+        "mobility": {
+          "en": "Build wrist tolerance gradually. Reach shoulders overhead without forcing the lower back to arch.",
+          "hi": "कलाई की सहनशीलता धीरे बनाएं। कमर मोड़े बिना कंधे ऊपर ले जाएँ।",
+          "hinglish": "Wrist tolerance gradually build. Lower back arch force kiye bina shoulders overhead."
+        },
+        "control": {
+          "en": "Use fingers for small corrections. Learn a safe exit before free kick-ups.",
+          "hi": "छोटे सुधार के लिए उँगलियाँ लें। फ्री किक-अप से पहले सुरक्षित एग्ज़िट सीखें।",
+          "hinglish": "Small correction ke liye fingers use karo. Free kick-up se pehle safe exit."
+        },
+        "readiness": {
+          "en": "Check wrist comfort, shoulder support, wall comfort and a reliable exit. If inversion feels unsafe, stay with floor drills.",
+          "hi": "कलाई आराम, शोल्डर सपोर्ट, दीवार का आराम और सुरक्षित एग्ज़िट जाँचें। असुरक्षित लगे तो फ्लोर ड्रिल करें।",
+          "hinglish": "Wrist comfort, shoulder support, wall comfort, reliable exit check. Unsafe lage to floor drills."
+        },
+        "steps": {
+          "en": [
+            "Clear the area and warm wrists and shoulders.",
+            "Use a wall route you can enter and leave safely.",
+            "Push tall through the shoulders and keep the ribs gently tucked.",
+            "Try small shifts or toe floats only when the wall hold is steady.",
+            "Use the exit you practised; do not collapse out."
+          ],
+          "hi": [
+            "जगह खाली कर कलाई-कंधे वार्म करें।",
+            "ऐसा वॉल रास्ता लें जिसमें सुरक्षित आ-जा सकें।",
+            "कंधों से ऊपर धकेलें और पसलियाँ हल्की अंदर रखें।",
+            "वॉल होल्ड स्थिर हो तभी छोटे शिफ्ट करें।",
+            "सीखे एग्ज़िट से निकलें; ढहकर न गिरें।"
+          ],
+          "hinglish": [
+            "Area clear, wrists/shoulders warm.",
+            "Aisa wall route lo jisme safe entry/exit ho.",
+            "Shoulders tall push, ribs gently tuck.",
+            "Wall hold steady ho tabhi small shifts/toe floats.",
+            "Practised exit use karo; collapse mat karo."
+          ]
+        },
+        "supporting_exercises": {
+          "en": [
+            "Wall plank",
+            "Pike shoulder shifts",
+            "Hollow-body hold",
+            "Wrist preparation",
+            "Safe exit practice"
+          ],
+          "hi": [
+            "वॉल प्लैंक",
+            "पाइक शोल्डर शिफ्ट",
+            "हॉलो-बॉडी होल्ड",
+            "कलाई तैयारी",
+            "सुरक्षित एग्ज़िट अभ्यास"
+          ],
+          "hinglish": [
+            "Wall plank",
+            "Pike shoulder shifts",
+            "Hollow hold",
+            "Wrist prep",
+            "Safe exit practice"
+          ]
+        },
+        "practice": {
+          "en": "Try 4–8 short wall bouts of 10–30 seconds, stopping well before fatigue. Wall-line and A-frame routes are both valid branches.",
+          "hi": "10–30 सेकंड के 4–8 छोटे वॉल अभ्यास करें और थकान से पहले रोकें। वॉल-लाइन और ए-फ्रेम दोनों रास्ते हैं।",
+          "hinglish": "10–30 sec ke 4–8 short wall bouts; fatigue se pehle stop. Wall-line/A-frame dono routes hain."
+        },
+        "mistakes": {
+          "en": [
+            "Practising without an exit.",
+            "Holding breath or letting shoulders sink.",
+            "Kicking harder to solve balance."
+          ],
+          "hi": [
+            "एग्ज़िट बिना अभ्यास।",
+            "साँस रोकना या कंधे ढीले करना।",
+            "बैलेंस के लिए ज़ोर से किक करना।"
+          ],
+          "hinglish": [
+            "Exit bina practice.",
+            "Breath hold ya shoulders sink.",
+            "Balance ke liye hard kick."
+          ]
+        },
+        "corrections": {
+          "en": "Return to wall drills, take shorter bouts and use small finger-pressure corrections.",
+          "hi": "वॉल ड्रिल पर लौटें, छोटे अभ्यास करें और उँगलियों से छोटे सुधार लें।",
+          "hinglish": "Wall drills par aao, short bouts, fingers se small corrections."
+        },
+        "advancement": {
+          "en": "Move toward free balance only after consistent safe entry, correction and exit in a clear area.",
+          "hi": "खाली जगह में लगातार सुरक्षित एंट्री, सुधार और एग्ज़िट के बाद ही फ्री बैलेंस करें।",
+          "hinglish": "Clear area mein consistent safe entry/correction/exit ke baad free balance."
+        },
+        "easier": {
+          "en": "Wall plank, supported pike or a short elevated hold.",
+          "hi": "वॉल प्लैंक, सहारे वाला पाइक या छोटा एलिवेटेड होल्ड।",
+          "hinglish": "Wall plank, supported pike, ya short elevated hold."
+        },
+        "harder": {
+          "en": "Handstand walking, press and one-arm work are separate advanced pathways.",
+          "hi": "हैंडस्टैंड वॉक, प्रेस और वन-आर्म अलग एडवांस्ड रास्ते हैं।",
+          "hinglish": "Handstand walk, press, one-arm alag advanced pathways hain."
+        },
+        "safety": {
+          "en": "Use open space and a wall; learn a safe exit before unsupported attempts. Keep away from glass, furniture and people.",
+          "hi": "खुली जगह और दीवार लें; बिना सहारे से पहले एग्ज़िट सीखें। काँच, फर्नीचर और लोगों से दूर रहें।",
+          "hinglish": "Open space/wall, unsupported se pehle exit. Glass, furniture, logon se door."
+        }
+      },
+      "stages": [
+        {
+          "id": "exit",
+          "title": {
+            "en": "Wrist prep and safe exit",
+            "hi": "कलाई तैयारी और सुरक्षित एग्ज़िट",
+            "hinglish": "Wrist prep aur safe exit"
+          },
+          "level": "Foundation",
+          "focus": {
+            "en": "Prepare hands and learn to come down safely.",
+            "hi": "हाथ तैयार करें और सुरक्षित नीचे आना सीखें।",
+            "hinglish": "Hands prepare aur safely neeche aana seekho."
+          },
+          "steps": {
+            "en": "Warm wrists and shoulders, then rehearse an easy exit before inversion.",
+            "hi": "कलाई-कंधे वार्म कर उल्टी स्थिति से पहले आसान एग्ज़िट दोहराएँ।",
+            "hinglish": "Wrists/shoulders warm, inversion se pehle easy exit rehearse."
+          },
+          "mistake": {
+            "en": "Loading cold wrists or skipping exit practice.",
+            "hi": "ठंडी कलाई लोड करना या एग्ज़िट छोड़ना।",
+            "hinglish": "Cold wrists load ya exit skip."
+          },
+          "criteria": {
+            "en": "Enter and leave the chosen beginner drill calmly.",
+            "hi": "शुरुआती ड्रिल में आराम से आएँ और निकलें।",
+            "hinglish": "Beginner drill calmly enter/exit."
+          },
+          "goal": {
+            "en": "5 calm exits to each safe side",
+            "hi": "हर सुरक्षित तरफ 5 शांत एग्ज़िट",
+            "hinglish": "Har safe side 5 calm exits"
+          },
+          "unlock": {
+            "en": "Move up only after the goal feels controlled in two separate sessions, with no pain and a safe way out.",
+            "hi": "दो अलग सेशन में लक्ष्य कंट्रोल से और दर्द बिना पूरा होने पर ही आगे बढ़ें। सुरक्षित तरीके से बाहर आना भी ज़रूरी है।",
+            "hinglish": "Do alag sessions mein goal controlled aur pain-free ho, safe exit bhi ho, tabhi aage badho."
+          },
+          "demo": "handstand_exit"
+        },
+        {
+          "id": "wall",
+          "title": {
+            "en": "Wall-supported alignment",
+            "hi": "वॉल-सपोर्ट अलाइनमेंट",
+            "hinglish": "Wall-supported alignment"
+          },
+          "level": "Building",
+          "focus": {
+            "en": "Build shoulder support and body line.",
+            "hi": "शोल्डर सपोर्ट और बॉडी लाइन बनाएं।",
+            "hinglish": "Shoulder support aur body line."
+          },
+          "steps": {
+            "en": "Use a wall route, push tall and practise short holds with a safe exit.",
+            "hi": "वॉल रास्ता लें, ऊपर धकेलें और एग्ज़िट के साथ छोटे होल्ड करें।",
+            "hinglish": "Wall route, tall push, safe exit ke saath short holds."
+          },
+          "mistake": {
+            "en": "Arching the back or letting shoulders sink.",
+            "hi": "कमर मोड़ना या कंधे ढीले करना।",
+            "hinglish": "Back arch ya shoulders sink."
+          },
+          "criteria": {
+            "en": "Repeat aligned short holds and exit safely.",
+            "hi": "अलाइन छोटे होल्ड दोहराएँ और सुरक्षित निकलें।",
+            "hinglish": "Aligned short holds repeat aur safe exit."
+          },
+          "goal": {
+            "en": "3 sets x 20-30-second wall holds",
+            "hi": "दीवार के साथ 3 होल्ड x 20–30 सेकंड",
+            "hinglish": "3 sets x 20-30-second wall holds"
+          },
+          "unlock": {
+            "en": "Move up only after the goal feels controlled in two separate sessions, with no pain and a safe way out.",
+            "hi": "दो अलग सेशन में लक्ष्य कंट्रोल से और दर्द बिना पूरा होने पर ही आगे बढ़ें। सुरक्षित तरीके से बाहर आना भी ज़रूरी है।",
+            "hinglish": "Do alag sessions mein goal controlled aur pain-free ho, safe exit bhi ho, tabhi aage badho."
+          },
+          "demo": "wall_handstand"
+        },
+        {
+          "id": "routes",
+          "title": {
+            "en": "Balance shifts or A-frame branch",
+            "hi": "बैलेंस शिफ्ट या ए-फ्रेम शाखा",
+            "hinglish": "Balance shifts / A-frame branch"
+          },
+          "level": "Building",
+          "focus": {
+            "en": "Learn small corrections; teaching routes can differ.",
+            "hi": "छोटे सुधार सीखें; सिखाने के रास्ते अलग हो सकते हैं।",
+            "hinglish": "Small corrections seekho; learning routes alag ho sakte hain."
+          },
+          "steps": {
+            "en": "Shift slightly, return to centre and keep a wall or safe exit available.",
+            "hi": "थोड़ा शिफ्ट करें, केंद्र लौटें और दीवार या एग्ज़िट पास रखें।",
+            "hinglish": "Thoda shift, center return, wall/safe exit paas rakho."
+          },
+          "mistake": {
+            "en": "Over-kicking or holding breath.",
+            "hi": "बहुत किक करना या साँस रोकना।",
+            "hinglish": "Over-kick ya breath hold."
+          },
+          "criteria": {
+            "en": "Make small corrections and leave the position safely.",
+            "hi": "छोटे सुधार करें और सुरक्षित निकलें।",
+            "hinglish": "Small correction aur safe exit."
+          },
+          "goal": {
+            "en": "5 controlled weight shifts per side",
+            "hi": "हर तरफ 5 नियंत्रित वेट-शिफ्ट",
+            "hinglish": "Har side 5 controlled weight shifts"
+          },
+          "unlock": {
+            "en": "Move up only after the goal feels controlled in two separate sessions, with no pain and a safe way out.",
+            "hi": "दो अलग सेशन में लक्ष्य कंट्रोल से और दर्द बिना पूरा होने पर ही आगे बढ़ें। सुरक्षित तरीके से बाहर आना भी ज़रूरी है।",
+            "hinglish": "Do alag sessions mein goal controlled aur pain-free ho, safe exit bhi ho, tabhi aage badho."
+          },
+          "demo": "wall_shift"
+        },
+        {
+          "id": "freestanding",
+          "title": {
+            "en": "Freestanding practice",
+            "hi": "फ्रीस्टैंडिंग अभ्यास",
+            "hinglish": "Freestanding practice"
+          },
+          "level": "Skill",
+          "focus": {
+            "en": "Practice free balance only with reliable entry and exit.",
+            "hi": "स्थिर एंट्री-एग्ज़िट के साथ ही फ्री बैलेंस करें।",
+            "hinglish": "Reliable entry/exit ke saath hi free balance."
+          },
+          "steps": {
+            "en": "Enter with control, push tall, correct with fingers and exit before fatigue.",
+            "hi": "कंट्रोल से आएँ, ऊपर धकेलें, उँगलियों से सुधारें और थकान से पहले निकलें।",
+            "hinglish": "Control entry, tall push, fingers se correction, fatigue se pehle exit."
+          },
+          "mistake": {
+            "en": "Repeated maximal kick-ups or practising near obstacles.",
+            "hi": "बार-बार मैक्सिमम किक-अप या बाधाओं के पास अभ्यास।",
+            "hinglish": "Repeated max kick-ups ya obstacles ke paas practice."
+          },
+          "criteria": {
+            "en": "Consistent safe entry, correction and exit in open space.",
+            "hi": "खुली जगह में लगातार सुरक्षित एंट्री, सुधार और एग्ज़िट।",
+            "hinglish": "Open space mein consistent safe entry/correction/exit."
+          },
+          "goal": {
+            "en": "Short attempts with a reliable exit",
+            "hi": "सुरक्षित एग्ज़िट के साथ छोटे प्रयास",
+            "hinglish": "Reliable exit ke saath short attempts"
+          },
+          "unlock": {
+            "en": "Only a qualified coach can decide when to progress this high-load or specialist stage. The number shown is a practice target, not permission to attempt the skill.",
+            "hi": "यह अधिक लोड या विशेष कौशल है। आगे का कदम योग्य कोच तय करें। संख्या अभ्यास लक्ष्य है, अकेले प्रयास की अनुमति नहीं।",
+            "hinglish": "High-load/specialist stage mein aage kab badhna hai qualified coach decide kare. Number practice target hai, permission nahi."
+          },
+          "demo": "freestanding_handstand"
+        }
+      ],
+      "demoAction": "freestanding_handstand"
+    },
+    {
+      "id": "one_arm_handstand",
+      "name": "One-Arm Handstand",
+      "alternativeNames": [
+        "OAHS",
+        "One-arm hand balance"
+      ],
+      "category": "Handstand",
+      "difficulty": "Elite",
+      "risk": "elite",
+      "equipment": [
+        "Clear firm floor",
+        "Qualified handstand coach"
+      ],
+      "sourceIds": [
+        "gmb_oahs",
+        "hsf_oahs"
+      ],
+      "content": {
+        "intro": {
+          "en": "An elite balance skill. Build a consistent two-arm handstand and coached weight shifts before lifting one hand.",
+          "hi": "एलीट बैलेंस स्किल। एक हाथ उठाने से पहले स्थिर टू-आर्म हैंडस्टैंड और कोच्ड वजन शिफ्ट बनाएं।",
+          "hinglish": "Elite balance skill. Ek hand lift se pehle stable two-arm handstand aur coached shifts."
+        },
+        "appearance": {
+          "en": "The body balances over one hand while the free arm and body shape counter small shifts.",
+          "hi": "एक हाथ पर शरीर संतुलित रहता है; दूसरा हाथ और बॉडी शेप छोटे शिफ्ट संभालते हैं।",
+          "hinglish": "Ek hand par balance; free arm/body shape small shifts counter karte hain."
+        },
+        "benefits": {
+          "en": [
+            "Develops advanced hand-balance control.",
+            "Builds on, never replaces, a strong two-arm handstand."
+          ],
+          "hi": [
+            "एडवांस्ड हैंड-बैलेंस कंट्रोल बनता है।",
+            "मज़बूत टू-आर्म हैंडस्टैंड पर आगे बनता है।"
+          ],
+          "hinglish": [
+            "Advanced hand-balance control banta hai.",
+            "Strong two-arm handstand par build hota hai."
+          ]
+        },
+        "primary_muscles": {
+          "en": [
+            "Shoulder stabilisers",
+            "Triceps",
+            "Wrist and finger muscles"
+          ],
+          "hi": [
+            "शोल्डर स्टेबिलाइज़र",
+            "ट्राइसेप्स",
+            "कलाई और उँगलियाँ"
+          ],
+          "hinglish": [
+            "Shoulder stabilizers",
+            "Triceps",
+            "Wrist/finger muscles"
+          ]
+        },
+        "supporting_muscles": {
+          "en": [
+            "Core and side trunk",
+            "Upper back",
+            "Glutes and legs"
+          ],
+          "hi": [
+            "कोर और साइड धड़",
+            "ऊपरी पीठ",
+            "ग्लूट्स और पैर"
+          ],
+          "hinglish": [
+            "Core/side trunk",
+            "Upper back",
+            "Glutes/legs"
+          ]
+        },
+        "equipment_detail": {
+          "en": "Requires a clear, firm floor and qualified handstand coach. Wall work does not make it beginner-safe.",
+          "hi": "खाली सख्त फर्श और योग्य हैंडस्टैंड कोच चाहिए। दीवार इसे शुरुआती-सुरक्षित नहीं बनाती।",
+          "hinglish": "Clear firm floor aur qualified coach chahiye. Wall ise beginner-safe nahi banati."
+        },
+        "alternatives": {
+          "en": "Practise two-arm handstands, wall weight shifts and supported side-flexion drills.",
+          "hi": "टू-आर्म हैंडस्टैंड, वॉल वेट शिफ्ट और सहारे वाले साइड-फ्लेक्शन करें।",
+          "hinglish": "Two-arm handstand, wall weight shifts, supported side-flexion drills."
+        },
+        "beginner_start": {
+          "en": "Do not start one-arm drills as a beginner. Build two-arm balance, alignment and safe exits with a coach.",
+          "hi": "शुरुआती हों तो वन-आर्म ड्रिल न करें। कोच के साथ टू-आर्म बैलेंस, अलाइनमेंट और एग्ज़िट बनाएं।",
+          "hinglish": "Beginner ho to one-arm drill nahi. Coach ke saath two-arm balance, line, exit banao."
+        },
+        "prerequisites": {
+          "en": "A qualified coach should confirm consistent two-arm balance, controlled weight shifts, safe exits and wrist tolerance. No single hold-time target is universal.",
+          "hi": "योग्य कोच स्थिर टू-आर्म बैलेंस, कंट्रोल्ड शिफ्ट, सुरक्षित एग्ज़िट और कलाई सहनशीलता जाँचे। कोई एक होल्ड-समय सब पर लागू नहीं।",
+          "hinglish": "Qualified coach stable two-arm balance, controlled shifts, safe exit, wrist tolerance confirm kare. Fixed hold time universal nahi."
+        },
+        "mobility": {
+          "en": "Use comfortable wrist loading, overhead shoulder range and side-body control. Never force the shoulder past the supporting hand.",
+          "hi": "आरामदायक कलाई लोड, ओवरहेड कंधे और साइड-बॉडी कंट्रोल चाहिए। कंधा सहारे वाले हाथ से आगे न धकेलें।",
+          "hinglish": "Comfortable wrist load, overhead shoulder, side-body control. Shoulder ko supporting hand se aage force mat karo."
+        },
+        "control": {
+          "en": "Shift a small amount while keeping the supporting shoulder over the hand. Finger pressure is built gradually.",
+          "hi": "सपोर्टिंग हाथ के ऊपर कंधा रखते हुए थोड़ा शिफ्ट करें। उँगली का दबाव धीरे सीखें।",
+          "hinglish": "Supporting hand ke upar shoulder rakhkar small shift. Finger pressure gradually seekho."
+        },
+        "readiness": {
+          "en": "Only begin if a qualified coach approves your two-arm balance, exits, shifts and wrist comfort. Pain or lost control means return to two hands.",
+          "hi": "योग्य कोच टू-आर्म बैलेंस, एग्ज़िट, शिफ्ट और कलाई आराम मंज़ूर करे तभी शुरू करें। दर्द या कंट्रोल जाए तो दो हाथों पर लौटें।",
+          "hinglish": "Coach two-arm balance, exits, shifts, wrist comfort approve kare tabhi start. Pain/control loss ho to two hands par aao."
+        },
+        "steps": {
+          "en": [
+            "Warm up and practise a safe exit.",
+            "Start in a stable straddle with hands relatively close.",
+            "Shift only a little toward one hand; keep that shoulder above it.",
+            "Return to centre and practise both sides.",
+            "Use finger-tenting or arm-lift steps only with qualified coaching."
+          ],
+          "hi": [
+            "वार्म-अप और सुरक्षित एग्ज़िट करें।",
+            "हाथ पास रखकर स्थिर स्ट्रैडल लें।",
+            "एक हाथ की ओर थोड़ा शिफ्ट करें और कंधा उसके ऊपर रखें।",
+            "केंद्र लौटें और दोनों तरफ अभ्यास करें।",
+            "फिंगर-टेंटिंग या हाथ उठाना केवल योग्य कोच के साथ।"
+          ],
+          "hinglish": [
+            "Warm-up aur safe exit practice.",
+            "Hands paas rakhkar stable straddle.",
+            "Ek hand ki taraf small shift, shoulder upar.",
+            "Center return, dono sides practice.",
+            "Finger-tenting/arm-lift sirf qualified coach ke saath."
+          ]
+        },
+        "supporting_exercises": {
+          "en": [
+            "Two-arm line work",
+            "Wall weight shifts",
+            "Straddle handstand",
+            "Side-flexion control",
+            "Coach-led finger-pressure drills"
+          ],
+          "hi": [
+            "टू-आर्म लाइन",
+            "वॉल वेट शिफ्ट",
+            "स्ट्रैडल हैंडस्टैंड",
+            "साइड-फ्लेक्शन कंट्रोल",
+            "कोच्ड फिंगर-प्रेशर ड्रिल"
+          ],
+          "hinglish": [
+            "Two-arm line work",
+            "Wall weight shifts",
+            "Straddle handstand",
+            "Side-flexion control",
+            "Coach-led finger drills"
+          ]
+        },
+        "practice": {
+          "en": "There is no generic set prescription. Use coach-led micro-practice; begin with a few small shifts, not unsupported one-arm holds.",
+          "hi": "सामान्य सेट सुझाव नहीं। कोच के साथ छोटा अभ्यास करें; कुछ शिफ्ट से शुरू करें, बिना सहारे होल्ड से नहीं।",
+          "hinglish": "Generic sets nahi. Coach ke saath micro-practice; small shifts se start, unsupported hold nahi."
+        },
+        "mistakes": {
+          "en": [
+            "Starting before two-arm balance is consistent.",
+            "Letting the shoulder travel past the hand.",
+            "Throwing the free arm or reducing finger support too quickly."
+          ],
+          "hi": [
+            "टू-आर्म बैलेंस से पहले शुरू करना।",
+            "कंधा हाथ से आगे ले जाना।",
+            "फ्री हाथ फेंकना या उँगली सहारा जल्दी घटाना।"
+          ],
+          "hinglish": [
+            "Two-arm balance consistent hone se pehle start.",
+            "Shoulder hand se aage.",
+            "Free arm throw ya finger support jaldi kam."
+          ]
+        },
+        "corrections": {
+          "en": "Return to two-arm line work, reduce the shift and ask your coach to check shoulder stacking.",
+          "hi": "टू-आर्म लाइन पर लौटें, शिफ्ट घटाएँ और कोच से कंधे की लाइन जाँचें।",
+          "hinglish": "Two-arm line par aao, shift kam, coach se shoulder stack check."
+        },
+        "advancement": {
+          "en": "A qualified coach must confirm repeatable control on both sides and safe exits before reducing support.",
+          "hi": "सपोर्ट घटाने से पहले योग्य कोच दोनों तरफ दोहराने योग्य कंट्रोल और एग्ज़िट जाँचे।",
+          "hinglish": "Support kam karne se pehle coach dono sides ka repeatable control/exit confirm kare."
+        },
+        "easier": {
+          "en": "Two-arm handstand, wall-supported shifts or floor weight-transfer drills.",
+          "hi": "टू-आर्म हैंडस्टैंड, वॉल-सपोर्ट शिफ्ट या फ्लोर वजन ट्रांसफर।",
+          "hinglish": "Two-arm handstand, wall shifts ya floor weight-transfer drills."
+        },
+        "harder": {
+          "en": "One-arm shapes and transitions are specialist progressions. Use individual coaching.",
+          "hi": "वन-आर्म शेप और ट्रांज़िशन विशेषज्ञ स्टेप हैं। व्यक्तिगत कोचिंग लें।",
+          "hinglish": "One-arm shapes/transitions specialist steps hain. Individual coaching lo."
+        },
+        "safety": {
+          "en": "Elite/high-risk skill. Do not attempt alone. Use a qualified coach, suitable floor and clear area. This guide cannot assess medical readiness.",
+          "hi": "एलीट/उच्च जोखिम स्किल। अकेले न करें। योग्य कोच, सही फर्श और खाली जगह लें। यह गाइड मेडिकल तैयारी नहीं जाँचती।",
+          "hinglish": "Elite/high-risk skill. Akele nahi. Qualified coach, suitable floor, clear area. Medical readiness yeh guide assess nahi karti."
+        }
+      },
+      "stages": [
+        {
+          "id": "base",
+          "title": {
+            "en": "Two-arm handstand readiness",
+            "hi": "टू-आर्म हैंडस्टैंड तैयारी",
+            "hinglish": "Two-arm handstand readiness"
+          },
+          "level": "Foundation gate",
+          "focus": {
+            "en": "Confirm the base skill before one-arm training.",
+            "hi": "वन-आर्म से पहले आधार स्किल पक्की करें।",
+            "hinglish": "One-arm se pehle base skill confirm."
+          },
+          "steps": {
+            "en": "Practise line, balance corrections and a safe exit on two hands with coach feedback.",
+            "hi": "कोच की प्रतिक्रिया के साथ दो हाथों पर लाइन, सुधार और सुरक्षित एग्ज़िट करें।",
+            "hinglish": "Coach feedback se two hands par line, correction, safe exit."
+          },
+          "mistake": {
+            "en": "Starting because a timer target was reached.",
+            "hi": "टाइमर लक्ष्य पूरा हुआ इसलिए शुरू करना।",
+            "hinglish": "Timer target hit hua isliye start."
+          },
+          "criteria": {
+            "en": "Coach confirms repeatable two-arm balance and reliable exits.",
+            "hi": "कोच स्थिर टू-आर्म बैलेंस और एग्ज़िट जाँचे।",
+            "hinglish": "Coach repeatable two-arm balance aur exits confirm kare."
+          },
+          "goal": {
+            "en": "Coach-checked two-arm balance and exits",
+            "hi": "कोच से दो-हाथ संतुलन और एग्ज़िट जाँच",
+            "hinglish": "Coach-checked two-arm balance/exits"
+          },
+          "unlock": {
+            "en": "Only a qualified coach can decide when to progress this high-load or specialist stage. The number shown is a practice target, not permission to attempt the skill.",
+            "hi": "दो अलग सेशन में लक्ष्य कंट्रोल से और दर्द बिना पूरा होने पर ही आगे बढ़ें। सुरक्षित तरीके से बाहर आना भी ज़रूरी है।",
+            "hinglish": "High-load/specialist stage mein aage kab badhna hai qualified coach decide kare. Number practice target hai, permission nahi."
+          },
+          "demo": "wall_handstand"
+        },
+        {
+          "id": "shift",
+          "title": {
+            "en": "Small weight shifts",
+            "hi": "छोटे वजन शिफ्ट",
+            "hinglish": "Small weight shifts"
+          },
+          "level": "Advanced",
+          "focus": {
+            "en": "Feel a small transfer while keeping the shoulder stacked.",
+            "hi": "कंधे की लाइन रखते हुए छोटा वजन शिफ्ट सीखें।",
+            "hinglish": "Shoulder stack rakhkar small transfer feel karo."
+          },
+          "steps": {
+            "en": "In a stable straddle, press down, shift slightly toward one hand, then return to centre.",
+            "hi": "स्थिर स्ट्रैडल में नीचे दबाएँ, एक हाथ की ओर थोड़ा शिफ्ट और केंद्र लौटें।",
+            "hinglish": "Stable straddle, press down, ek hand ki taraf small shift, center return."
+          },
+          "mistake": {
+            "en": "Shifting too far or letting the shoulder drift.",
+            "hi": "बहुत शिफ्ट करना या कंधा भटकना।",
+            "hinglish": "Zyada shift ya shoulder drift."
+          },
+          "criteria": {
+            "en": "Controlled shifts on both sides; return to centre without panic.",
+            "hi": "दोनों तरफ कंट्रोल्ड शिफ्ट और बिना घबराहट केंद्र वापसी।",
+            "hinglish": "Dono taraf controlled shift, bina panic center return."
+          },
+          "goal": {
+            "en": "5 very small shifts per side",
+            "hi": "हर तरफ 5 छोटे शिफ्ट",
+            "hinglish": "Har side 5 small shifts"
+          },
+          "unlock": {
+            "en": "Only a qualified coach can decide when to progress this high-load or specialist stage. The number shown is a practice target, not permission to attempt the skill.",
+            "hi": "दो अलग सेशन में लक्ष्य कंट्रोल से और दर्द बिना पूरा होने पर ही आगे बढ़ें। सुरक्षित तरीके से बाहर आना भी ज़रूरी है।",
+            "hinglish": "High-load/specialist stage mein aage kab badhna hai qualified coach decide kare. Number practice target hai, permission nahi."
+          },
+          "demo": "handstand_shift"
+        },
+        {
+          "id": "side",
+          "title": {
+            "en": "Side flexion and finger support",
+            "hi": "साइड फ्लेक्शन और उँगली सहारा",
+            "hinglish": "Side flexion aur finger support"
+          },
+          "level": "Advanced",
+          "focus": {
+            "en": "Add counterbalance only within a coach-approved range.",
+            "hi": "कोच की सीमा में ही काउंटरबैलेंस जोड़ें।",
+            "hinglish": "Coach-approved range mein counterbalance."
+          },
+          "steps": {
+            "en": "Keep shoulder stacked, add a small hip shift, and reduce finger support only when comfortable.",
+            "hi": "कंधा लाइन में रखें, छोटा हिप शिफ्ट और सहज हो तभी उँगली सहारा घटाएँ।",
+            "hinglish": "Shoulder stacked, small hip shift, comfortable ho tab finger support kam."
+          },
+          "mistake": {
+            "en": "Throwing the arm or reducing support too quickly.",
+            "hi": "हाथ फेंकना या सहारा जल्दी घटाना।",
+            "hinglish": "Arm throw ya support jaldi kam."
+          },
+          "criteria": {
+            "en": "Coach confirms control and comfortable pressure in both directions.",
+            "hi": "कोच दोनों तरफ कंट्रोल और सहज दबाव जाँचे।",
+            "hinglish": "Coach dono directions ka control/comfortable pressure check kare."
+          },
+          "goal": {
+            "en": "Coach-guided assisted holds",
+            "hi": "कोच के साथ सहारे वाले होल्ड",
+            "hinglish": "Coach-guided assisted holds"
+          },
+          "unlock": {
+            "en": "Only a qualified coach can decide when to progress this high-load or specialist stage. The number shown is a practice target, not permission to attempt the skill.",
+            "hi": "यह अधिक लोड या विशेष कौशल है। आगे का कदम योग्य कोच तय करें। संख्या अभ्यास लक्ष्य है, अकेले प्रयास की अनुमति नहीं।",
+            "hinglish": "High-load/specialist stage mein aage kab badhna hai qualified coach decide kare. Number practice target hai, permission nahi."
+          },
+          "demo": "one_arm_balance"
+        },
+        {
+          "id": "hold",
+          "title": {
+            "en": "One-arm hold and transitions",
+            "hi": "वन-आर्म होल्ड और ट्रांज़िशन",
+            "hinglish": "One-arm hold aur transitions"
+          },
+          "level": "Elite",
+          "focus": {
+            "en": "Specialist practice after earlier stages are established.",
+            "hi": "पहले स्टेज बनने के बाद विशेषज्ञ अभ्यास।",
+            "hinglish": "Earlier stages ke baad specialist practice."
+          },
+          "steps": {
+            "en": "Follow an individual coach plan, spot and exit signal in a clear area.",
+            "hi": "खाली जगह में व्यक्तिगत कोच प्लान, स्पॉट और एग्ज़िट संकेत मानें।",
+            "hinglish": "Clear area mein coach ka individual plan, spot, exit signal follow karo."
+          },
+          "mistake": {
+            "en": "Maximal unsupported attempts alone.",
+            "hi": "अकेले मैक्सिमम बिना-सहारे प्रयास।",
+            "hinglish": "Akele max unsupported attempts."
+          },
+          "criteria": {
+            "en": "Coach confirms repeatable control and safe exits; there is no app-only pass mark.",
+            "hi": "कोच स्थिर कंट्रोल और एग्ज़िट जाँचे; ऐप अकेले पास नहीं दे सकता।",
+            "hinglish": "Coach repeatable control/exit confirm kare; app-only pass mark nahi."
+          },
+          "goal": {
+            "en": "Coach-led specialist practice",
+            "hi": "कोच के साथ विशेष अभ्यास",
+            "hinglish": "Coach-led specialist practice"
+          },
+          "unlock": {
+            "en": "Only a qualified coach can decide when to progress this high-load or specialist stage. The number shown is a practice target, not permission to attempt the skill.",
+            "hi": "यह अधिक लोड या विशेष कौशल है। आगे का कदम योग्य कोच तय करें। संख्या अभ्यास लक्ष्य है, अकेले प्रयास की अनुमति नहीं।",
+            "hinglish": "High-load/specialist stage mein aage kab badhna hai qualified coach decide kare. Number practice target hai, permission nahi."
+          },
+          "demo": "one_arm_handstand"
+        }
+      ],
+      "demoAction": "one_arm_handstand"
+    },
+    {
+      "id": "push_up",
+      "name": "Push-Up",
+      "alternativeNames": [
+        "Floor push-up",
+        "Press-up"
+      ],
+      "category": "Pushing",
+      "difficulty": "Beginner",
+      "risk": "standard",
+      "equipment": [
+        "Wall",
+        "Stable incline surface",
+        "Floor"
+      ],
+      "sourceIds": [
+        "nerdfitness_pushup_2025",
+        "nsca_resistance_progressions_2023"
+      ],
+      "content": {
+        "intro": {
+          "en": "A push-up is a floor press. Lower your chest with your body firm, then press the floor away. Start at a level you can control.",
+          "hi": "पुश-अप में शरीर सीधा रखकर छाती नीचे लाते हैं, फिर फर्श को धकेलकर ऊपर आते हैं। अपनी क्षमता के स्तर से शुरू करें।",
+          "hinglish": "Push-up floor press hai. Body firm rakhkar chest neeche lao, phir floor push karke upar. Apne level se shuru."
+        },
+        "appearance": {
+          "en": "The head, hips and heels move together. Hands stay under or just outside the shoulders.",
+          "hi": "सिर, कूल्हे और एड़ी एक साथ चलते हैं। हाथ कंधों के नीचे या थोड़ा बाहर रहें।",
+          "hinglish": "Head, hips aur heels saath move karte hain. Hands shoulders ke neeche ya thoda bahar."
+        },
+        "benefits": {
+          "en": "Practises chest, shoulder and elbow pressing strength at a level you can adjust.",
+          "hi": "छाती, कंधे और कोहनी की धकेलने की ताकत को अपनी क्षमता से अभ्यास करें।",
+          "hinglish": "Chest, shoulders aur elbows ki pressing strength apne level par practice hoti hai."
+        },
+        "primary_muscles": {
+          "en": "Chest and triceps",
+          "hi": "छाती और ट्राइसेप्स",
+          "hinglish": "Chest aur triceps"
+        },
+        "supporting_muscles": {
+          "en": "Front shoulders, abdominal muscles and glutes steady the body.",
+          "hi": "आगे के कंधे, पेट और ग्लूट्स शरीर को स्थिर रखते हैं।",
+          "hinglish": "Front shoulders, abs aur glutes body ko steady rakhte hain."
+        },
+        "equipment_detail": {
+          "hi": "पहले दीवार, फिर स्थिर काउंटर या बेंच, फिर फर्श। खिसकने या पलटने वाला फर्नीचर न लें।",
+          "en": "Wall, fixed incline surface and floor",
+          "hinglish": "Wall, fixed incline aur floor"
+        },
+        "alternatives": {
+          "en": "Use a higher fixed surface to make the press easier. The wall is the easiest option.",
+          "hi": "धकेलना आसान करने के लिए हाथ ऊँची स्थिर सतह पर रखें। दीवार सबसे आसान है।",
+          "hinglish": "Press easy karne ke liye high fixed surface. Wall easiest."
+        },
+        "beginner_start": {
+          "en": "Start at the highest level where you can keep a straight body and complete a comfortable range.",
+          "hi": "उस ऊँचाई से शुरू करें जहाँ शरीर सीधा रहे और आराम से पूरी रेंज हो।",
+          "hinglish": "Us height se start karo jahan body seedhi aur range comfortable ho."
+        },
+        "prerequisites": {
+          "en": "Use a stable wall or support and make sure hands and feet cannot slip.",
+          "hi": "मज़बूत दीवार या सहारा लें और हाथ-पैर फिसलने न दें।",
+          "hinglish": "Stable wall/support lo aur hands-feet slip na hon."
+        },
+        "mobility": {
+          "en": "Choose a hand position that feels comfortable at the wrists. Raise the hands if the floor position feels uncomfortable.",
+          "hi": "हाथ ऐसी जगह रखें जहाँ कलाई आराम में रहे। फर्श पर असुविधा हो तो हाथ ऊँचे रखें।",
+          "hinglish": "Hands aise rakho ki wrists comfortable rahen. Floor uncomfortable ho to hands upar."
+        },
+        "control": {
+          "en": "Keep your body in one line and lower under control.",
+          "hi": "शरीर एक सीध में रखें और कंट्रोल से नीचे जाएँ।",
+          "hinglish": "Body ek line mein rakho aur control se lower karo."
+        },
+        "readiness": {
+          "en": "Choose the wall or incline where you can do smooth reps without pain. Stop if symptoms appear.",
+          "hi": "ऐसी दीवार या ऊँचाई चुनें जहाँ दर्द बिना स्मूद रेप हों। लक्षण आएँ तो रुकें।",
+          "hinglish": "Aisi wall/incline chuno jahan pain-free smooth reps hon. Symptoms par stop."
+        },
+        "steps": {
+          "en": "Place hands a little wider than shoulders. Keep head, hips and heels aligned. Bend elbows and lower the chest toward the wall or support. Press back up without letting the hips sag.",
+          "hi": "हाथ कंधों से थोड़ा बाहर रखें। सिर, कूल्हे और एड़ी एक सीध में रखें। कोहनी मोड़कर छाती दीवार या सहारे की ओर लाएँ। कूल्हे झुकाए बिना वापस धकेलें।",
+          "hinglish": "Hands shoulders se thode bahar. Head, hips, heels line mein. Elbows bend karke chest support ki taraf; hips sag kiye bina push."
+        },
+        "breathing": {
+          "en": "Breathe in as you lower and breathe out as you press up.",
+          "hi": "नीचे जाते समय साँस लें और ऊपर धकेलते समय छोड़ें।",
+          "hinglish": "Neeche aate waqt inhale, upar push karte waqt exhale."
+        },
+        "supporting_exercises": {
+          "en": "Easy planks and short wall holds help you practise a steady body line.",
+          "hi": "हल्के प्लैंक और छोटे वॉल होल्ड से शरीर सीधा रखना सीखें।",
+          "hinglish": "Easy planks aur short wall holds se body line seekho."
+        },
+        "practice": {
+          "en": "Start with 2-3 sets of 6-10 clean reps at one height. Rest at least a day between hard sessions.",
+          "hi": "एक ऊँचाई पर 6–10 साफ रेप के 2–3 सेट करें। कठिन सेशन के बीच आराम का दिन रखें।",
+          "hinglish": "Ek height par 6-10 clean reps ke 2-3 sets. Hard sessions ke beech rest day."
+        },
+        "mistakes": {
+          "en": "Hips sag, head reaches forward, elbows flare wide or the chest stops short of the support.",
+          "hi": "कूल्हे झुकना, सिर आगे करना, कोहनी बाहर जाना या छाती का सहारे तक न पहुँचना।",
+          "hinglish": "Hips sag, head aage, elbows flare ya chest support tak na aaye."
+        },
+        "corrections": {
+          "en": "Raise the hands, shorten the range slightly and move your head with your body. Keep elbows at a comfortable angle near your sides.",
+          "hi": "हाथ ऊँचे रखें, रेंज थोड़ी छोटी करें और सिर शरीर के साथ चलाएँ। कोहनी शरीर के पास आरामदायक कोण पर रखें।",
+          "hinglish": "Hands upar, range thodi chhoti, head body ke saath. Elbows sides ke paas comfortable."
+        },
+        "advancement": {
+          "en": "Keep the same height until you reach its goal with steady form. Then lower the hand support a little.",
+          "hi": "एक ही ऊँचाई पर तब तक रहें जब तक लक्ष्य साफ फॉर्म में पूरा न हो। फिर हाथों का सहारा थोड़ा नीचे करें।",
+          "hinglish": "Goal steady form se ho tab same height. Phir hand support thoda neeche."
+        },
+        "plateau": {
+          "en": "Keep the current height, use fewer reps and rest more. Do not rush to a lower surface.",
+          "hi": "वर्तमान ऊँचाई रखें, कम रेप करें और अधिक आराम लें। जल्दी नीचे सतह पर न जाएँ।",
+          "hinglish": "Current height rakho, reps kam aur rest zyada. Lower surface par jaldi mat jao."
+        },
+        "easier": {
+          "en": "Stand closer to the wall or use a higher fixed support.",
+          "hi": "दीवार के पास खड़े हों या ऊँचा मज़बूत सहारा लें।",
+          "hinglish": "Wall ke paas ya high fixed support use karo."
+        },
+        "harder": {
+          "en": "Lower the hand support gradually. Keep full range and body alignment before choosing a harder variation.",
+          "hi": "हाथों का सहारा धीरे नीचे करें। कठिन रूप से पहले पूरी रेंज और शरीर की सीध रखें।",
+          "hinglish": "Hand support dheere neeche. Hard variation se pehle full range aur body line."
+        },
+        "recovery": {
+          "en": "Rest at least a day between hard sessions. Reduce work if soreness changes your movement.",
+          "hi": "कठिन सेशन के बीच कम से कम एक दिन आराम करें। दर्द से मूवमेंट बदले तो अभ्यास घटाएँ।",
+          "hinglish": "Hard sessions ke beech rest day. Soreness movement badle to kaam kam."
+        },
+        "safety": {
+          "en": "Use a fixed surface that cannot slide or tip. Stop for pain, numbness, dizziness or loss of control.",
+          "hi": "ऐसी सतह लें जो खिसके या पलटे नहीं। दर्द, सुन्नपन, चक्कर या कंट्रोल खोने पर रुकें।",
+          "hinglish": "Fixed surface use karo. Pain, numbness, dizziness ya control loss par stop."
+        },
+        "stop_signals": {
+          "en": "Stop if pain, numbness, dizziness or unusual weakness appears. Seek qualified help if symptoms continue.",
+          "hi": "दर्द, सुन्नपन, चक्कर या असामान्य कमज़ोरी हो तो रुकें। लक्षण बने रहें तो योग्य विशेषज्ञ से बात करें.",
+          "hinglish": "Pain, numbness, dizziness ya unusual weakness par stop. Symptoms rahein to qualified help lo."
+        }
+      },
+      "stages": [
+        {
+          "id": "wall",
+          "title": {
+            "en": "Wall push-up",
+            "hi": "दीवार पर पुश-अप",
+            "hinglish": "Wall push-up"
+          },
+          "level": "Foundation",
+          "demo": "wall_pushup",
+          "focus": {
+            "en": "Learn the press with a very light load.",
+            "hi": "हल्के भार से धकेलना सीखें।",
+            "hinglish": "Light load par press seekho."
+          },
+          "steps": {
+            "en": "Place hands at chest height on a wall. Step back, keep a straight line and bring your chest toward the wall. Press away.",
+            "hi": "दीवार पर छाती की ऊँचाई पर हाथ रखें। पीछे कदम लें, शरीर सीधा रखें और छाती दीवार की ओर लाएँ। फिर धकेलें।",
+            "hinglish": "Wall par chest height par haath. Peeche step, body straight, chest wall ki taraf, phir push."
+          },
+          "mistake": {
+            "en": "Bending at the waist or letting the head lead.",
+            "hi": "कमर से मुड़ना या सिर पहले ले जाना।",
+            "hinglish": "Waist bend ya head pehle."
+          },
+          "criteria": {
+            "en": "Complete three sets of 10 smooth reps with the body in one line.",
+            "hi": "शरीर सीधा रखकर 10 स्मूद रेप के तीन सेट करें।",
+            "hinglish": "Body line ke saath 3 x 10 smooth reps."
+          },
+          "goal": {
+            "en": "3 sets x 10 reps",
+            "hi": "3 सेट x 10 रेप",
+            "hinglish": "3 sets x 10 reps"
+          },
+          "unlock": {
+            "en": "Move to the incline only after 3 sets of 10 clean reps in two sessions. Use a wall with clear floor space.",
+            "hi": "दो सेशन में 10 साफ रेप के तीन सेट के बाद ही इन्क्लाइन पर जाएँ। दीवार के सामने जगह खाली रखें।",
+            "hinglish": "Do sessions mein 3x10 clean reps ke baad incline. Wall ke saamne clear space rakho."
+          }
+        },
+        {
+          "id": "incline",
+          "title": {
+            "en": "Incline push-up",
+            "hi": "इन्क्लाइन पुश-अप",
+            "hinglish": "Incline push-up"
+          },
+          "level": "Building",
+          "demo": "incline_pushup",
+          "focus": {
+            "en": "Lower the hand support while keeping the same body line.",
+            "hi": "शरीर सीधा रखते हुए हाथों का सहारा नीचे करें।",
+            "hinglish": "Body line rakhkar hand support neeche lao."
+          },
+          "steps": {
+            "en": "Use a fixed counter or bench that cannot move. Hands under shoulders; lower your chest toward the edge, then press up.",
+            "hi": "ऐसा स्थिर काउंटर या बेंच लें जो न हिले। हाथ कंधों के नीचे रखें, छाती किनारे की ओर लाएँ और ऊपर धकेलें।",
+            "hinglish": "Fixed counter/bench use karo. Hands shoulders ke neeche, chest edge ki taraf, phir press."
+          },
+          "mistake": {
+            "en": "Using a surface that slides or letting hips sag.",
+            "hi": "खिसकती सतह लेना या कूल्हे झुकाना।",
+            "hinglish": "Sliding surface ya hips sag."
+          },
+          "criteria": {
+            "en": "Complete three sets of 10 full, controlled reps at the same surface height.",
+            "hi": "एक ही ऊँचाई पर पूरी रेंज के 10 कंट्रोल रेप के तीन सेट करें।",
+            "hinglish": "Same height par 3 x 10 full controlled reps."
+          },
+          "goal": {
+            "en": "3 sets x 10 reps",
+            "hi": "3 सेट x 10 रेप",
+            "hinglish": "3 sets x 10 reps"
+          },
+          "unlock": {
+            "en": "Lower the hand support only after 3 sets of 10 clean reps in two sessions. Make one small height change at a time.",
+            "hi": "दो सेशन में 10 साफ रेप के तीन सेट के बाद ही हाथों का सहारा नीचे करें। एक बार में ऊँचाई थोड़ा बदलें।",
+            "hinglish": "Do sessions mein 3x10 clean reps ke baad hi support neeche. Ek baar mein chhota height change."
+          }
+        },
+        {
+          "id": "kneeling",
+          "title": {
+            "en": "Knee push-up",
+            "hi": "घुटनों वाला पुश-अप",
+            "hinglish": "Knee push-up"
+          },
+          "level": "Building",
+          "demo": "knee_pushup",
+          "focus": {
+            "en": "Practise floor pressing with knees supporting part of your body.",
+            "hi": "घुटनों का सहारा लेकर फर्श पर धकेलने का अभ्यास करें।",
+            "hinglish": "Knees ke support se floor press practice karo."
+          },
+          "steps": {
+            "en": "Kneel on a mat and keep a straight line from head to knees. Lower your chest between the hands and press back up.",
+            "hi": "मैट पर घुटनों के बल आएँ और सिर से घुटनों तक शरीर सीधा रखें। हाथों के बीच छाती नीचे लाएँ और वापस धकेलें।",
+            "hinglish": "Mat par kneel. Head se knees tak body straight. Hands ke beech chest lower, phir push up."
+          },
+          "mistake": {
+            "en": "Folding at the hips or reaching the face forward.",
+            "hi": "कूल्हे मोड़ना या चेहरा आगे करना।",
+            "hinglish": "Hips fold ya face aage."
+          },
+          "criteria": {
+            "en": "Complete three sets of 10 controlled reps with the body straight from head to knees.",
+            "hi": "सिर से घुटने तक शरीर सीधा रखकर 10 कंट्रोल रेप के तीन सेट करें।",
+            "hinglish": "Head-to-knee body straight rakhkar 3 x 10 controlled reps."
+          },
+          "goal": {
+            "en": "3 sets x 10 reps",
+            "hi": "3 सेट x 10 रेप",
+            "hinglish": "3 sets x 10 reps"
+          },
+          "unlock": {
+            "en": "Move to floor push-ups after 3 sets of 10 clean knee reps in two sessions. Keep a controlled lower and full range.",
+            "hi": "दो सेशन में 10 साफ नी-पुश-अप के तीन सेट के बाद फर्श वाले पुश-अप पर जाएँ। नीचे कंट्रोल रखें और पूरी रेंज करें।",
+            "hinglish": "Do sessions mein 3x10 clean knee push-ups ke baad floor push-up. Lower control aur full range."
+          }
+        },
+        {
+          "id": "floor",
+          "title": {
+            "en": "First floor push-up",
+            "hi": "पहला फर्श पुश-अप",
+            "hinglish": "First floor push-up"
+          },
+          "level": "Skill",
+          "demo": "push_up",
+          "focus": {
+            "en": "Perform the full push-up with a straight body and controlled depth.",
+            "hi": "सीधा शरीर और कंट्रोल गहराई के साथ पूरा पुश-अप करें।",
+            "hinglish": "Seedhi body aur controlled depth ke saath full push-up."
+          },
+          "steps": {
+            "en": "Start in a high plank. Brace gently, lower the chest until the upper arms are near parallel with the floor or to a comfortable pain-free depth, then press up.",
+            "hi": "हाई प्लैंक में आएँ। शरीर कसें, छाती को तब तक नीचे लाएँ जब तक ऊपरी बाँहें फर्श के लगभग समानांतर हों या आरामदायक दर्द-रहित गहराई हो, फिर ऊपर धकेलें।",
+            "hinglish": "High plank. Body brace, chest ko upper arms floor ke paas parallel tak ya comfortable pain-free depth tak lower, phir press up."
+          },
+          "mistake": {
+            "en": "Hips sag, elbows flare hard or the neck reaches toward the floor.",
+            "hi": "कूल्हे झुकना, कोहनी बहुत बाहर जाना या गर्दन नीचे बढ़ाना।",
+            "hinglish": "Hips sag, elbows zyada flare ya neck neeche reach."
+          },
+          "criteria": {
+            "en": "Build toward three sets of 8-10 clean reps. Stop the set when body alignment changes.",
+            "hi": "धीरे-धीरे 8–10 साफ रेप के तीन सेट तक बढ़ें। शरीर की सीध बदले तो सेट रोकें।",
+            "hinglish": "Dheere 3?8-10 clean reps tak build. Body line badle to set stop."
+          },
+          "goal": {
+            "en": "Build toward 3 sets x 8-10 reps",
+            "hi": "3 सेट x 8–10 रेप तक बढ़ें",
+            "hinglish": "3 sets x 8-10 reps tak build"
+          },
+          "unlock": {
+            "en": "This is the target skill. Add reps gradually. The stage goal is a practice guide, not a medical readiness test.",
+            "hi": "यह लक्ष्य कौशल है। रेप धीरे बढ़ाएँ। लक्ष्य अभ्यास गाइड है, मेडिकल जाँच नहीं।",
+            "hinglish": "Yahi target skill. Reps dheere badhao. Goal practice guide hai, medical test nahi."
+          }
+        }
+      ],
+      "demoAction": "push_up"
+    }
+  ]
+}

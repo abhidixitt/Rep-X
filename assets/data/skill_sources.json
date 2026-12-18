@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "accessedAt": "2026-12-08",
+  "sources": [
+    {
+      "id": "calimove_pullup_2024",
+      "title": "Pull Ups for Beginners – How to Get from 0 to 5 Pull Ups!",
+      "author": "Cali Move",
+      "published": "2024-01-26",
+      "url": "https://blog.calimove.com/2024/01/26/pull-ups-for-beginners-how-to-get-from-0-to-5-pull-ups/",
+      "supports": "Beginner preparation, hangs, rows, assistance and controlled lowering.",
+      "notes": "One coaching article; individual dose varies.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "gmb_pullup",
+      "title": "How To Build Up To Pull-Ups: A 3-Step Bodyweight Progression",
+      "author": "GMB Fitness; Ryan Hurst is identified as GMB Fitness Head Coach",
+      "published": "Not stated",
+      "url": "https://gmb.io/pull-ups/",
+      "supports": "Pulling preparation and gradual progression toward controlled negatives.",
+      "notes": "Coaching guidance, not a clinical standard.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "calimove_planche_2026",
+      "title": "Planche Progression: From Tuck to Full Planche",
+      "author": "El Eggs, Cali Move",
+      "published": "2026-09-22",
+      "url": "https://blog.calimove.com/2026/09/22/planche-progression-guide/",
+      "supports": "Straight-arm planche progressions, wrist, shoulder and body-tension preparation.",
+      "notes": "Credentials are not stated on this page; no timeline claims are repeated.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "gmb_planche_video",
+      "title": "Planche Progression: Step by Step (Wrists and Shoulders Included)",
+      "author": "GMB Fitness (verified channel)",
+      "published": "2015-03-24",
+      "url": "https://www.youtube.com/watch?v=8mnNpNZ88Oo",
+      "supports": "Planche progression and joint preparation.",
+      "notes": "Official video link only; REP X does not download or redistribute it.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "calimove_muscleup_2026",
+      "title": "How to Do a Muscle Up: The Complete Progression",
+      "author": "El Eggs, Cali Move",
+      "published": "2026-09-14",
+      "url": "https://blog.calimove.com/2026/09/14/muscle-up-progression-guide/",
+      "supports": "Pull-up, dip and false-grip prerequisites; transitions and warm-up.",
+      "notes": "Rep thresholds are that author’s suggestions, not universal readiness rules.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "gmb_rings",
+      "title": "Gymnastic Rings Training Guides: Muscle-Ups & More",
+      "author": "GMB Fitness",
+      "published": "Not stated",
+      "url": "https://gmb.io/rings-/",
+      "supports": "Ring setup and general ring-skill preparation.",
+      "notes": "Broad coaching overview; no universal readiness threshold.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "elbow_progressions",
+      "title": "Elbow Lever: Setup, Hold Times and Easier Steps",
+      "author": "Calisthenics Progressions (EASYTECH)",
+      "published": "Not stated",
+      "url": "https://calisthenicsprogressions.com/guides/elbow-lever",
+      "supports": "Hand position, straddle and one-leg variations, sample holds and rest.",
+      "notes": "Author qualification is not stated and the page contains commercial links; treat as lower-confidence coaching guidance.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "og_charts",
+      "title": "Overcoming Gravity 2nd Edition Exercise Charts",
+      "author": "Steven Low / Overcoming Gravity; PDF hosted by Calisthenics 101",
+      "published": "2020 chart PDF",
+      "url": "https://www.calisthenics-101.co.uk/wp-content/uploads/2020/05/Overcoming-Gravity-2nd-Edition-Exercise-Charts.pdf",
+      "supports": "Cross-check that elbow lever is categorized in a broad bodyweight progression chart.",
+      "notes": "Chart is an overview, not a detailed tutorial; the linked copy is not redistributed.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "calimove_handstand_2026",
+      "title": "Handstand Progression: The Complete Guide",
+      "author": "El Eggs, Cali Move",
+      "published": "2026-09-17",
+      "url": "https://blog.calimove.com/2026/09/17/handstand-progression-guide/",
+      "supports": "Wrist and shoulder preparation, wall-supported work and balance practice.",
+      "notes": "Approximate timelines on the page are omitted because outcomes vary.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "gmb_handstand",
+      "title": "How To Do A Handstand – Best Progression",
+      "author": "GMB Fitness; Ryan Hurst is identified as GMB Fitness Head Coach",
+      "published": "Not stated",
+      "url": "https://gmb.io/HANDSTAND/",
+      "supports": "Alternate A-frame, Frogger and wall routes, assessment, joint prep and exits.",
+      "notes": "GMB presents a different learning route; REP X keeps it as a branch, not a required order.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "gmb_oahs",
+      "title": "One Arm Handstands: Advanced Hand Balancing Tutorial",
+      "author": "GMB Fitness",
+      "published": "Not stated",
+      "url": "https://gmb.io/oahs/",
+      "supports": "Hand placement, small weight shifts, side flexion, tenting and gradual arm extension.",
+      "notes": "Advanced coaching resource; not a substitute for spotting or individual coaching.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "hsf_oahs",
+      "title": "Are Your Ready For The One-Arm Handstand?",
+      "author": "Handstand Factory",
+      "published": "2023-09-29",
+      "url": "https://handstandfactory.com/articles/are-your-ready-for-the-one-arm-handstand/",
+      "supports": "One-arm balance follows substantial two-arm handstand practice.",
+      "notes": "Page advertises paid programs; REP X links only to its public article and makes no timeline promises.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "nsca_resistance_progressions_2023",
+      "title": "Progressive Strategies for Teaching Fundamental Resistance Training Movement Patterns",
+      "author": "National Strength and Conditioning Association (NSCA)",
+      "published": "2023",
+      "accessed": "2026-12-08",
+      "url": "https://www.nsca.com/contentassets/3d09f06f0b4c4f6fbd8cc382ed1f3d4a/ptq-10.2.1-progressive-strategies-for-teaching-fundamental-resistance-training-movement-patterns.pdf",
+      "supports": "Technique and ordering examples for horizontal push-ups, assisted pull-ups, pull-ups and inverted rows.",
+      "notes": "General movement-teaching article; does not prescribe an individual calisthenics skill program or universal repetition gates."
+    },
+    {
+      "id": "nerdfitness_pushup_2025",
+      "title": "The Push-up Progression Plan (Get Your First Push-up!)",
+      "author": "Jim Bathurst, Nerd Fitness",
+      "published": "2025-02-10",
+      "accessed": "2026-12-08",
+      "url": "https://www.nerdfitness.com/blog/push-up-progression-plan/",
+      "supports": "Wall, elevated, knee and floor push-up variations; approximately 8-10 rep coaching benchmarks and form cues.",
+      "notes": "Editorial coaching advice. REP X uses rep goals as adjustable practice benchmarks, not universal readiness or medical tests."
+    }
+  ]
+}
